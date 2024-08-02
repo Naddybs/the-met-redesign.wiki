@@ -1,7 +1,7 @@
 .
 
 
-## package json aangemaakt + geinstalleerd
+## Package json aangemaakt + geinstalleerd
 ### `2 september`
 
 [Package json aangemaakt](https://github.com/Naddybs/the-met-redesign/commit/7264423f0046fb6ab7bdb1e02640ab16360ced64)
