@@ -5,6 +5,9 @@
 
 _The metropolitan Museum of Art oftewel the The Met is een van de grootste kunstmusea ter wereld. Het museum heeft meer dan 2 miljoen kunstwerken die een periode van meer dan 5000 jaar bestaan. The Met is toegewijd aan het bevorderen van kunsteducatie en het delen van rijkdom van wereldculturen door middel van hun uitgebreide collectie en diverse programma's._
 
+<img width="613" alt="Schermafbeelding 2024-08-02 om 16 59 33" src="https://github.com/user-attachments/assets/9a25f19a-b441-4c86-b67a-5fa134b53d52">
+
+
 ***
 ### Opdrachtomschrijving
 
