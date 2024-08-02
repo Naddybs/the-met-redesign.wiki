@@ -1,10 +1,9 @@
 .
 
 
+## package json aangemaakt + geinstalleerd
+### `2 september`
 
-2 september
-
-package json aangemaakt + geinstalleerd
 [Package json aangemaakt](https://github.com/Naddybs/the-met-redesign/commit/7264423f0046fb6ab7bdb1e02640ab16360ced64)
 
 Voor mijn eigen repo heb ik geleerd hoe ik mijn eigen package.json kan aanmaken. Hier heb ik het commando npm init voor gebruikt in de terminal. Om dit succesvol te doen heb ik een paar stappen uitgevoerd:
