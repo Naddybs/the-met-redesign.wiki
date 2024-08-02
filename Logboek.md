@@ -6,3 +6,6 @@
 3.
 ### 2 Augustus
 [Mappenstructuur commit](https://github.com/Naddybs/the-met-redesign/commit/26fc2a97716e45864dce4c3468cc584b6d1e43f9)
+
+[Package json aangemaakt](https://github.com/Naddybs/the-met-redesign/commit/7264423f0046fb6ab7bdb1e02640ab16360ced64)
+
