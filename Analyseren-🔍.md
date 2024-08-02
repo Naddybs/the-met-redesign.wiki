@@ -1,4 +1,4 @@
-`# The Metropolitan Museum of Art: redesign`
+# `The Metropolitan Museum of Art: redesign`
 
 ***
 ## Inleiding
