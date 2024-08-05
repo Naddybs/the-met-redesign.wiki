@@ -50,6 +50,31 @@ app.listen(app.get('port'), () => {
 
 ***
 
-# API url's definiëren, data ophalen, routes, index renderen..
+# API url's definiëren, data fetchen, routes, index renderen..
 ### 5 augustus
+
+## Data ophalen met fetch
+
+`Wat is fetch?`
+
+De `fetch` functie in JS wordt gebruikt om `data op te halen` van een URL (API).
+
+<details><summary>code snippet</summary>
+```server.js
+// Helper functie om JSON data op te halen uit url, omzetten naar object en retourneren
+const fetchJson = async (url) => {
+  const response = await fetch(url);
+  return response.json();
+};
+```
+fetch(url) haalt data op van de gegeven url. Vervolgens wordt de response omgezet in JSON en geretourneerd.
+</details>
+
+
+
+The Met Museum API biedt verschillende endpoints(urls) om data op te halen, zoals afdelingen, objecten en details van objecten. Ik gebruik in mijn code deze endpoints om de nodige informatue op te halen en weer te geven op mijn website.
+
+
+Om data op te halen van the met API maak ik functies.
+
 
