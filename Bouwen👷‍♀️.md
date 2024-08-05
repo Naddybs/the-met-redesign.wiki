@@ -24,6 +24,7 @@ Ik ben gestart met het opzetten van de server. Om dit te doen heb ik eerst het `
 Om vervolgens de `server te starten` heb ik eerst de `poort ingesteld `waarop de server zal luisteren. In dit geval poort 3000.
 
 <details><summary>Code snippet</summary>
+
 ```Server,js
 // Hiermee maak je een nieuwe express app
 // Deze app is een object met een aantal methodes die je kunt gebruiken om een server te maken en routes te definiëren
