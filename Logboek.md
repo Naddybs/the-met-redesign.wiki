@@ -9,3 +9,8 @@
 
 [Package json aangemaakt](https://github.com/Naddybs/the-met-redesign/commit/7264423f0046fb6ab7bdb1e02640ab16360ced64)
 
+### 5 augustus
+- Ophalen van data met fetch, routes definieren, data dynamisch weergeven
+- making sense of the code, documenteren van uitleg en begrijpen. 
+
+
