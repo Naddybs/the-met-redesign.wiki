@@ -25,7 +25,7 @@ Om vervolgens de `server te starten` heb ik eerst de `poort ingesteld `waarop de
 
 <details><summary>Code snippet</summary>
 
-```Server,js
+```Server.js
 // Hiermee maak je een nieuwe express app
 // Deze app is een object met een aantal methodes die je kunt gebruiken om een server te maken en routes te definiëren
 // Met import express from 'express'; importeer je de express module uit de node_modules map
