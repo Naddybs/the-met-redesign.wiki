@@ -47,8 +47,9 @@ app.listen(app.get('port'), () => {
   console.log(`Server is running at http://localhost:${app.get('port')}`);
 ```
 </details>
+
 ***
 
-
-
+# API url's definiëren, data ophalen, routes, index renderen..
+### 5 augustus
 
