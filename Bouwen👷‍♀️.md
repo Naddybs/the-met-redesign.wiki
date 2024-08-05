@@ -57,9 +57,12 @@ app.listen(app.get('port'), () => {
 
 `Wat is fetch?`
 
-De `fetch` functie in JS wordt gebruikt om `data op te halen` van een URL (API).
+De `fetch` functie in JS wordt gebruikt om `data op te halen` van een URL (API). 
+
+Deze helper functie dient als opzet en uitleg van hoe een fetch te werk gaat, hier een korte uitleg:
 
 <details><summary>code snippet</summary>
+
 ```server.js
 // Helper functie om JSON data op te halen uit url, omzetten naar object en retourneren
 const fetchJson = async (url) => {
@@ -67,7 +70,8 @@ const fetchJson = async (url) => {
   return response.json();
 };
 ```
-fetch(url) haalt data op van de gegeven url. Vervolgens wordt de response omgezet in JSON en geretourneerd.
+- fetch(url) haalt data op van de gegeven url. Vervolgens wordt de response omgezet in JSON en geretourneerd.
+
 </details>
 
 
