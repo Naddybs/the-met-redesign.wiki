@@ -53,7 +53,7 @@ app.listen(app.get('port'), () => {
 # API url's definiëren, data fetchen, routes, index renderen..
 ### 5 augustus
 
-## Data ophalen met fetch
+## Data ophalen met fetch- inleiding
 
 `Wat is fetch?`
 
@@ -74,6 +74,8 @@ const fetchJson = async (url) => {
 
 </details>
 
+
+***
 
 
 The Met Museum API biedt verschillende endpoints(urls) om data op te halen, zoals afdelingen, objecten en details van objecten. Ik gebruik in mijn code deze endpoints om de nodige informatue op te halen en weer te geven op mijn website.
