@@ -70,7 +70,14 @@ const fetchJson = async (url) => {
   return response.json();
 };
 ```
-- fetch(url) haalt data op van de gegeven url. Vervolgens wordt de response omgezet in JSON en geretourneerd.
+`fetch(url) haalt data op van de gegeven url. Vervolgens wordt de response omgezet in JSON en geretourneerd.`
+
+- `async` maakt de functie asynchroon, waardoor je await kunt gebruiken binnen de functie
+- `fetch(url)` haalt de data op van de gegeven url
+- `await` wacht tot de fetch is voltooid voordat het verder gaat.
+- `response.json()` zet de response om in JSON format
+- `return` retourneert de JSON data
+
 
 </details>
 
@@ -78,9 +85,79 @@ const fetchJson = async (url) => {
 ***
 
 
-The Met Museum API biedt verschillende endpoints(urls) om data op te halen, zoals afdelingen, objecten en details van objecten. Ik gebruik in mijn code deze endpoints om de nodige informatue op te halen en weer te geven op mijn website.
+[The Met Museum API](https://metmuseum.github.io/) biedt verschillende endpoints(urls) om data op te halen, zoals afdelingen, objecten en details van objecten. Ik gebruik in mijn code deze endpoints om de nodige informatie op te halen en weer te geven op mijn website.
+
+de fetch functie haalt de data op van de gegeven url en retourneert deze data in JSON format. Ik gebruik deze functie om data van de Met Museum API op te halen. Dooor url's dynamisch aan te passen met parameters kan ik specifieke informatie opvragen en weergeven op de website.
+
+### Wat zijn parameters en hoe gebruik ik deze
+
+Parameters zijn waarden die je kunt toevoegen aan een url om specifieke informatie op te vragen of verzenden. Ze kunnen worden gebruikt om een API te vertellen welke specifieke gegevens je nodig hebt. Parameters worden vaak toegevoegd aan een url na een vraagteken (?).
+
+voorbeeld van hoe ik parameters heb gebruikt:
+
+1. Ik heb eerst de basis url om objecten op te halen:
+
+https://collectionapi.metmuseum.org/public/collection/v1/objects
+
+Vervolgens heb ik parameters toegevoegd om specifiekere informatie op te vragen, in dit geval objecten binnen een bepaalde afdeling.
+
+DepartmentIds is de parameter die door de Met Museum API wordt gebruikt om objecten van specifieke afdelingen op te halen.
+
+<img width="661" alt="Schermafbeelding 2024-08-06 om 02 00 32" src="https://github.com/user-attachments/assets/c8c5b6ca-e956-4b8c-bd22-6accc1f5ebd9">
+
+Nu ik dit weet ga ik dynamisch de parameter toevoegen in de code.
+- template literals in JS maken het mogelijk om variabelen eenvoudig in een string te plaatsen ${}.
 
 
-Om data op te halen van the met API maak ik functies.
 
+
+
+***
+
+### 1. Afdelingen ophalen
+
+Dit is de url van de Met API die ik heb gebruikt om alle afdelingen (departments) op te halen. De url geeft een lijst met afdelingen in het museum.
+
+```server.js
+const departmentsUrl = 'https://collectionapi.metmuseum.org/public/collection/v1/departments';
+```
+
+vervolgens heb ik een functie aangemaakt om de afdelingen op te halen:
+
+```server.js
+const fetchDepartments = async () => {
+  const data = await fetchJson(departmentsUrl);
+  return data.departments;
+};
+```
+Hier wordt de data opgehaald van de departmentsUrl. De response wordt omgezet in JSON en de lijst van afdelingen wordt geretourneerd.
+
+- `fetchDepartments` is een asynchrone functie die de lijst van afdelingen ophaalt.
+- `fetchJson(departmentsUrl)` haalt data op van de departmentsUrl
+- `return data.departments `retourneert de lijst van afdelingen.
+
+2. objecten binnen een afdeling ophalen
+
+URL: https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=[departmentId]
+
+Deze url geeft een lijst van objecten binnen een bepaalde afdeling. Ik voeg hier de departmentID toe als parameter in de url.
+
+De data wprdt opgehaald van de url de repsonse omgezet in json en de eerste 10 object ID's uit de lijst worden geretourneerd.
+
+- `fetchDepartmentObjects `is een asynchrone functie die de objecten binnen een afdeling ophaalt.
+- `departmentId `is een parameter die de ID van de afdeling vertegenwoordigt
+- `objectsUrl` maakt de URL aan voor het ophalen van objecten binnen een specifieke afdeling door de departmentId parameter toe te voegen.
+-` data.objectIDs.slice(0, 10)` retourneert de eerste 10 object ID's uit de opgehaalde data.
+
+
+
+
+3. URL: https://collectionapi.metmuseum.org/public/collection/v1/objects/[objectID]
+
+Deze url geeft de details van een specifiek kunstwerk. Ik voeg de objectID toe als een parameter in de url.
+
+- `fetchObjectDetails` is een asynchrone functie die de details van een individueel kunstwerk ophaalt.
+- `objectId` is een parameter die de ID van het kunstwerk vertegenwoordigt.
+- `objectUrl `maakt de URL aan voor het ophalen van de details van een specifiek kunstwerk door de objectId parameter toe te voegen.
+- `data `retourneert de opgehaalde data.
 
