@@ -2,7 +2,7 @@
 
 
 ## Package json aangemaakt
-### `2 september`
+### `2 augustus`
 
 [Package json aangemaakt](https://github.com/Naddybs/the-met-redesign/commit/7264423f0046fb6ab7bdb1e02640ab16360ced64)
 
@@ -15,7 +15,7 @@ Voor mijn eigen repo heb ik geleerd hoe ik mijn eigen package.json kan aanmaken.
 2. npm install --save-dev nodemon
 
 ## Server opgezet
-### 2 augustus
+### `2 augustus`
 
 [Server opzet commit](https://github.com/Naddybs/the-met-redesign/commit/4d63b3144d500ea23e89b16b1e42ef6d43f87818)
 
@@ -51,7 +51,9 @@ app.listen(app.get('port'), () => {
 ***
 
 # API url's definiëren, data fetchen, routes, index renderen..
-### 5 augustus
+
+`### 5 augustus`
+
 [Data fetch commit](https://github.com/Naddybs/the-met-redesign/commit/325b2c71af2121afc8993a46b165c46fd0bb2f49)
 
 ## Data ophalen met fetch- inleiding
@@ -84,31 +86,61 @@ const fetchJson = async (url) => {
 
 
 ***
+### Inleiding toepassing fetch in code
 
+[The Met Museum API](https://metmuseum.github.io/) biedt verschillende `endpoints`(urls) om data op te halen, zoals afdelingen, objecten en details van objecten. Ik gebruik in mijn code deze endpoints om de nodige informatie op te halen en weer te geven op mijn website.
 
-[The Met Museum API](https://metmuseum.github.io/) biedt verschillende endpoints(urls) om data op te halen, zoals afdelingen, objecten en details van objecten. Ik gebruik in mijn code deze endpoints om de nodige informatie op te halen en weer te geven op mijn website.
+- de `fetch functie haalt de data op` van de gegeven url en `retourneert `deze data in `JSON format`. 
+- Ik gebruik deze functie om data van de Met Museum API op te halen.
+- Door url's dynamisch aan te passen met `parameters` kan ik specifieke informatie opvragen en weergeven op de website.
 
-de fetch functie haalt de data op van de gegeven url en retourneert deze data in JSON format. Ik gebruik deze functie om data van de Met Museum API op te halen. Dooor url's dynamisch aan te passen met parameters kan ik specifieke informatie opvragen en weergeven op de website.
+***
 
 ### Wat zijn parameters en hoe gebruik ik deze
 
-Parameters zijn waarden die je kunt toevoegen aan een url om specifieke informatie op te vragen of verzenden. Ze kunnen worden gebruikt om een API te vertellen welke specifieke gegevens je nodig hebt. Parameters worden vaak toegevoegd aan een url na een vraagteken (?).
+`Parameters zijn waarden die je kunt toevoegen aan een url om specifieke informatie op te vragen of verzenden.` Ze kunnen worden gebruikt om een API te vertellen welke specifieke gegevens je nodig hebt. `Parameters` worden vaak toegevoegd aan een url na een vraagteken `(?)`.
 
-voorbeeld van hoe ik parameters heb gebruikt:
+> voorbeeld van hoe ik parameters heb gebruikt:
 
 1. Ik heb eerst de basis url om objecten op te halen:
 
 https://collectionapi.metmuseum.org/public/collection/v1/objects
 
-Vervolgens heb ik parameters toegevoegd om specifiekere informatie op te vragen, in dit geval objecten binnen een bepaalde afdeling.
+2. Vervolgens heb ik `parameters ` toegevoegd om specifiekere informatie op te vragen, in dit geval objecten binnen een bepaalde afdeling.
 
-DepartmentIds is de parameter die door de Met Museum API wordt gebruikt om objecten van specifieke afdelingen op te halen.
+- `DepartmentIds` is de parameter die door de Met Museum API wordt gebruikt om objecten van specifieke afdelingen op te halen.
 
 <img width="661" alt="Schermafbeelding 2024-08-06 om 02 00 32" src="https://github.com/user-attachments/assets/c8c5b6ca-e956-4b8c-bd22-6accc1f5ebd9">
 
 Nu ik dit weet ga ik dynamisch de parameter toevoegen in de code.
-- template literals in JS maken het mogelijk om variabelen eenvoudig in een string te plaatsen ${}.
+- `template literals` in JS maken het mogelijk om variabelen eenvoudig in een` string `te plaatsen ${}.
 
+```server.js
+const fetchDepartmentObjects = async (departmentId) => {
+  const objectsUrl = `https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=${departmentId}`;
+  const data = await fetchJson(objectsUrl);
+  return data.objectIDs.slice(0, 10); // Haal de eerste 10 objecten op
+};
+```
+1. Definieren van de functie
+
+fetchDepartmentObjects is een asynchrone functie die de parameter departmentId ontvangt. Deze parameter vertegenwoordigt de ID van de afdeling waarvoor ik de objecten wil ophalen
+
+2. definieren van de url met template literals
+
+Binnen de template literal voeg ik de waarde van departmentId dynamisch toe aan de url met ${departmentId}.
+
+Door de departmentID dynamisch aan de url toe te voegen, kunnen objecten van een specifieke afdeling worden opgehaald en weergegeven.
+
+`Breakdown:`
+
+De parameter departmentIds in de url wordt gebruikt om objecten van een specifieke afdeling op te halen. De waarde van departmentId, die gelijk is aan de id van de afdeling, wordt dynamisch aan deze parameter toegevoegd. Dit zorgt er dus voor dat de API de objecten retourneert die tot die specifieke afdeling behoren.
+
+voorbeeld: als departmentId gelijk is aan 5 wordt de url >
+
+<img width="731" alt="Schermafbeelding 2024-08-06 om 02 49 25" src="https://github.com/user-attachments/assets/ae0790e4-b800-4663-823f-eeefe96d09f6">
+
+wat de objecten van afdeling 5 ophaalt.
 
 
 
