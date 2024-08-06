@@ -187,9 +187,9 @@ De data wordt opgehaald van de url de repsonse omgezet in json en de eerste 10 o
 ***
 
 
-3. Object details ophalen
+## 3. Object details ophalen
 
- URL: https://collectionapi.metmuseum.org/public/collection/v1/objects/[objectID]
+Url: https://collectionapi.metmuseum.org/public/collection/v1/objects/[objectID]
 
 Deze url geeft de details van een specifiek kunstwerk. Ik voeg de objectID toe als een parameter in de url.
 
