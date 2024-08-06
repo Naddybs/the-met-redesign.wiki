@@ -52,6 +52,7 @@ app.listen(app.get('port'), () => {
 
 # API url's definiëren, data fetchen, routes, index renderen..
 ### 5 augustus
+[Data fetch commit](https://github.com/Naddybs/the-met-redesign/commit/325b2c71af2121afc8993a46b165c46fd0bb2f49)
 
 ## Data ophalen met fetch- inleiding
 
