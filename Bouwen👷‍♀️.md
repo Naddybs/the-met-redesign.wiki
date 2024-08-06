@@ -193,6 +193,17 @@ Url: https://collectionapi.metmuseum.org/public/collection/v1/objects/[objectID]
 
 Deze url geeft de details van een specifiek kunstwerk. Ik voeg de objectID toe als een parameter in de url.
 
+```server.js
+// Haal details van een individueel kunstwerk op
+// haalt de details van een object op door het objectId te gebruiken als parameter en retourneer de details nadat deze zijn opgehaald
+// hiermeee kun je de details van een specifiek object ophalen
+const fetchObjectDetails = async (objectId) => {
+  const objectUrl = `https://collectionapi.metmuseum.org/public/collection/v1/objects/${objectId}`;
+  const data = await fetchJson(objectUrl);
+  return data;
+};
+```
+
 - `fetchObjectDetails` is een asynchrone functie die de details van een individueel kunstwerk ophaalt.
 - `objectId` is een parameter die de ID van het kunstwerk vertegenwoordigt.
 - `objectUrl `maakt de URL aan voor het ophalen van de details van een specifiek kunstwerk door de objectId parameter toe te voegen.
