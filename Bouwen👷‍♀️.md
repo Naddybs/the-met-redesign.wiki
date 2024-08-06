@@ -203,11 +203,16 @@ const fetchObjectDetails = async (objectId) => {
   return data;
 };
 ```
-<details><summary>Code snippet</summary>
+<details><summary>Code breakdown</summary>
+
 - `fetchObjectDetails` is een asynchrone functie die de details van een individueel kunstwerk ophaalt.
+
 - `objectId` is een parameter die de ID van het kunstwerk vertegenwoordigt.
+
 - `objectUrl `maakt de URL aan voor het ophalen van de details van een specifiek kunstwerk door de objectId parameter toe te voegen.
+
 - `data `retourneert de opgehaalde data.
+
 </details>
 
 ***
