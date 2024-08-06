@@ -216,3 +216,9 @@ const fetchObjectDetails = async (objectId) => {
 </details>
 
 ***
+
+# Routes definiëren 
+Routes bepalen hoe de server moet reageren op verschillende url paden die de gebruiker bezoekt. Ik leg hieronder verder uit hoe ik routes definieer en gebruik.
+
+### Hoofdpagina route
+
