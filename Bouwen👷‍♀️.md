@@ -133,7 +133,7 @@ Url: https://collectionapi.metmuseum.org/public/collection/v1/objects?department
 
 1. Ik heb eerst de basis url om objecten op te halen:
 
-https://collectionapi.metmuseum.org/public/collection/v1/objects
+- https://collectionapi.metmuseum.org/public/collection/v1/objects
 
 2. Vervolgens heb ik `parameters ` toegevoegd om specifiekere informatie op te vragen, in dit geval objecten binnen een bepaalde afdeling.
 
@@ -152,17 +152,17 @@ const fetchDepartmentObjects = async (departmentId) => {
   return data.objectIDs.slice(0, 10); // Haal de eerste 10 objecten op
 };
 ```
-1. Definieren van de functie
+### 1. Definieren van de functie
 
 `fetchDepartmentObjects` is een `asynchrone functie `die de parameter `departmentId` ontvangt. Deze `parameter `vertegenwoordigt de ID van de afdeling waarvoor ik de objecten wil ophalen
 
-2. definieren van de url met template literals
+### 2. definieren van de url met template literals
 
 Binnen de `template literal` voeg ik de `waarde `van `departmentId` dynamisch toe aan de url met `${departmentId}`.
 
 - Door de` departmentID` dynamisch aan de url toe te voegen, kunnen objecten van een specifieke afdeling worden opgehaald en weergegeven.
 
-`Breakdown samenvatting `
+### `Breakdown samenvatting `
 
 De parameter `departmentIds` in de url wordt gebruikt om objecten van een specifieke afdeling op te halen. De waarde van `departmentId`, die gelijk is aan de id van de afdeling, wordt dynamisch aan deze parameter toegevoegd. Dit zorgt er dus voor dat de API de objecten retourneert die tot die specifieke afdeling behoren.
 
@@ -172,7 +172,7 @@ De parameter `departmentIds` in de url wordt gebruikt om objecten van een specif
 
 wat de objecten van afdeling 5 ophaalt!!
 
-De data wordt opgehaald van de url de repsonse omgezet in json en de eerste 10 object ID's uit de lijst worden geretourneerd.
+De data wordt opgehaald van de url de repsonse omgezet in json en de eerste 10 object ID's uit de lijst worden geretourneerd (slice).
 
 <details><summary>Volledige code breakdown</summary>
 
