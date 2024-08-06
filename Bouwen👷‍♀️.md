@@ -58,7 +58,7 @@ app.listen(app.get('port'), () => {
 
 ## Data ophalen met fetch- inleiding
 
-`Wat is fetch?`
+### `Wat is fetch?`
 
 De `fetch` functie in JS wordt gebruikt om `data op te halen` van een URL (API). 
 
@@ -105,7 +105,7 @@ Dit is de url van de Met API die ik heb gebruikt om alle afdelingen (departments
 const departmentsUrl = 'https://collectionapi.metmuseum.org/public/collection/v1/departments';
 ```
 
-vervolgens heb ik een functie aangemaakt om de afdelingen op te halen:
+Vervolgens heb ik een functie aangemaakt om de afdelingen op te halen:
 
 ```server.js
 const fetchDepartments = async () => {
@@ -121,9 +121,9 @@ Hier wordt de data opgehaald van de departmentsUrl. De response wordt omgezet in
 
 ## `2. objecten binnen een afdeling ophalen (parameters)`
 
-URL: https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=[departmentId]
+Url: https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=[departmentId]
 
-Deze url geeft een lijst van objecten binnen een bepaalde afdeling. Ik voeg hier de departmentID toe als parameter in de url.
+`Deze url geeft een lijst van objecten binnen een bepaalde afdeling. Ik voeg hier de departmentID toe als parameter in de url.`
 
 ### Wat zijn parameters en hoe gebruik ik deze
 
@@ -142,6 +142,7 @@ https://collectionapi.metmuseum.org/public/collection/v1/objects
 <img width="661" alt="Schermafbeelding 2024-08-06 om 02 00 32" src="https://github.com/user-attachments/assets/c8c5b6ca-e956-4b8c-bd22-6accc1f5ebd9">
 
 Nu ik dit weet ga ik dynamisch de parameter toevoegen in de code.
+
 - `template literals` in JS maken het mogelijk om variabelen eenvoudig in een` string `te plaatsen ${}.
 
 ```server.js
