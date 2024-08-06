@@ -124,23 +124,25 @@ const fetchDepartmentObjects = async (departmentId) => {
 ```
 1. Definieren van de functie
 
-fetchDepartmentObjects is een asynchrone functie die de parameter departmentId ontvangt. Deze parameter vertegenwoordigt de ID van de afdeling waarvoor ik de objecten wil ophalen
+`fetchDepartmentObjects` is een `asynchrone functie `die **de parameter ** `departmentId` ontvangt. Deze `parameter `vertegenwoordigt de ID van de afdeling waarvoor ik de objecten wil ophalen
 
 2. definieren van de url met template literals
 
-Binnen de template literal voeg ik de waarde van departmentId dynamisch toe aan de url met ${departmentId}.
+Binnen de `template literal` voeg ik de `waarde `van `departmentId` dynamisch toe aan de url met `${departmentId}`.
 
-Door de departmentID dynamisch aan de url toe te voegen, kunnen objecten van een specifieke afdeling worden opgehaald en weergegeven.
+- Door de` departmentID` dynamisch aan de url toe te voegen, kunnen objecten van een specifieke afdeling worden opgehaald en weergegeven.
 
-`Breakdown:`
+`Breakdown samenvatting `
 
-De parameter departmentIds in de url wordt gebruikt om objecten van een specifieke afdeling op te halen. De waarde van departmentId, die gelijk is aan de id van de afdeling, wordt dynamisch aan deze parameter toegevoegd. Dit zorgt er dus voor dat de API de objecten retourneert die tot die specifieke afdeling behoren.
+De parameter `departmentIds` in de url wordt gebruikt om objecten van een specifieke afdeling op te halen. De waarde van `departmentId`, die gelijk is aan de id van de afdeling, wordt dynamisch aan deze parameter toegevoegd. Dit zorgt er dus voor dat de API de objecten retourneert die tot die specifieke afdeling behoren.
 
-voorbeeld: als departmentId gelijk is aan 5 wordt de url >
+**voorbeeld:** als `departmentId` gelijk is aan 5 wordt de url >
 
 <img width="731" alt="Schermafbeelding 2024-08-06 om 02 49 25" src="https://github.com/user-attachments/assets/ae0790e4-b800-4663-823f-eeefe96d09f6">
 
-wat de objecten van afdeling 5 ophaalt.
+wat de objecten van afdeling 5 ophaalt!!
+
+
 
 
 
@@ -175,14 +177,70 @@ URL: https://collectionapi.metmuseum.org/public/collection/v1/objects?department
 
 Deze url geeft een lijst van objecten binnen een bepaalde afdeling. Ik voeg hier de departmentID toe als parameter in de url.
 
+### Wat zijn parameters en hoe gebruik ik deze
+
+`Parameters zijn waarden die je kunt toevoegen aan een url om specifieke informatie op te vragen of verzenden.` Ze kunnen worden gebruikt om een API te vertellen welke specifieke gegevens je nodig hebt. `Parameters` worden vaak toegevoegd aan een url na een vraagteken `(?)`.
+
+> voorbeeld van hoe ik parameters heb gebruikt:
+
+1. Ik heb eerst de basis url om objecten op te halen:
+
+https://collectionapi.metmuseum.org/public/collection/v1/objects
+
+2. Vervolgens heb ik `parameters ` toegevoegd om specifiekere informatie op te vragen, in dit geval objecten binnen een bepaalde afdeling.
+
+- `DepartmentIds` is de parameter die door de Met Museum API wordt gebruikt om objecten van specifieke afdelingen op te halen.
+
+<img width="661" alt="Schermafbeelding 2024-08-06 om 02 00 32" src="https://github.com/user-attachments/assets/c8c5b6ca-e956-4b8c-bd22-6accc1f5ebd9">
+
+Nu ik dit weet ga ik dynamisch de parameter toevoegen in de code.
+- `template literals` in JS maken het mogelijk om variabelen eenvoudig in een` string `te plaatsen ${}.
+
+```server.js
+const fetchDepartmentObjects = async (departmentId) => {
+  const objectsUrl = `https://collectionapi.metmuseum.org/public/collection/v1/objects?departmentIds=${departmentId}`;
+  const data = await fetchJson(objectsUrl);
+  return data.objectIDs.slice(0, 10); // Haal de eerste 10 objecten op
+};
+```
+1. Definieren van de functie
+
+`fetchDepartmentObjects` is een `asynchrone functie `die **de parameter ** `departmentId` ontvangt. Deze `parameter `vertegenwoordigt de ID van de afdeling waarvoor ik de objecten wil ophalen
+
+2. definieren van de url met template literals
+
+Binnen de `template literal` voeg ik de `waarde `van `departmentId` dynamisch toe aan de url met `${departmentId}`.
+
+- Door de` departmentID` dynamisch aan de url toe te voegen, kunnen objecten van een specifieke afdeling worden opgehaald en weergegeven.
+
+`Breakdown samenvatting `
+
+De parameter `departmentIds` in de url wordt gebruikt om objecten van een specifieke afdeling op te halen. De waarde van `departmentId`, die gelijk is aan de id van de afdeling, wordt dynamisch aan deze parameter toegevoegd. Dit zorgt er dus voor dat de API de objecten retourneert die tot die specifieke afdeling behoren.
+
+**voorbeeld:** als `departmentId` gelijk is aan 5 wordt de url >
+
+<img width="731" alt="Schermafbeelding 2024-08-06 om 02 49 25" src="https://github.com/user-attachments/assets/ae0790e4-b800-4663-823f-eeefe96d09f6">
+
+wat de objecten van afdeling 5 ophaalt!!
+
+
+
+
+
+
 De data wprdt opgehaald van de url de repsonse omgezet in json en de eerste 10 object ID's uit de lijst worden geretourneerd.
+
+<details><summary>Volledige code breakdown</summary>
 
 - `fetchDepartmentObjects `is een asynchrone functie die de objecten binnen een afdeling ophaalt.
 - `departmentId `is een parameter die de ID van de afdeling vertegenwoordigt
 - `objectsUrl` maakt de URL aan voor het ophalen van objecten binnen een specifieke afdeling door de departmentId parameter toe te voegen.
 -` data.objectIDs.slice(0, 10)` retourneert de eerste 10 object ID's uit de opgehaalde data.
 
+</details>
 
+
+***
 
 
 3. URL: https://collectionapi.metmuseum.org/public/collection/v1/objects/[objectID]
