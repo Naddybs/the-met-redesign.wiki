@@ -222,3 +222,22 @@ Routes bepalen hoe de server moet reageren op verschillende url paden die de geb
 
 ### Hoofdpagina route
 
+```server.js
+app.get('/', async (req, res) => {
+  const departments = await fetchDepartments();
+  res.render('index', { departments, objects: [] });
+});
+```
+- Eerst definieer ik de route voor de hoofdpagina met app.get ('/'). Dit betekent dat wanneer iemand de url 'http://localhost:3000/' bezoekt, deze route wordt aangeroepen.
+- Vervolgens heb ik een asynchrone functie gemaakt die een verzoek (req) ontvangt en een antwoord (res) terugstuurt.
+- Ik roep de fetchDepartments functie aan om de lijst van afdelingen op te halen. 
+- Tot slot wordt de index.ejs gerenderd en worden de afdelingen en een lege lijst van objecten doorgegeven. 
+
+### Wat gebeurd er dus precies? 
+Wanneer de hoofdpagina wordt bezocht, roept de route handler de fetchdepartments dfunctie aan die ik eerder heb gedefinieerd. De fetchdepartments functie doet een fetch aanroep naar de url van de met api om afdelingen op te halen. De respons van de API wordt omgezet naar JSON en de lijst van afdelingen (data.departments) wordt teruggegeven. Tot slot wordt de lijst van afdelingen doorgeggeven aan de index.ejs template en gerenderd in de HTML pagina .
+
+<img width="367" alt="Schermafbeelding 2024-08-08 om 19 39 07" src="https://github.com/user-attachments/assets/315e2520-f739-435d-9e84-643f33c71016">
+
+***
+
+
