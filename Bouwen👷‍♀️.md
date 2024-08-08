@@ -203,15 +203,13 @@ const fetchObjectDetails = async (objectId) => {
   return data;
 };
 ```
-<details><summary>Code breakdown</summary>
+<details><summary>Code uitleg</summary>
 
-- `fetchObjectDetails` is een asynchrone functie die de details van een individueel kunstwerk ophaalt.
+Eerst definieer ik een asynchrone functie genaamd `fetchObjectDetails` die de` parameter objectId` accepteert. Deze parameter vertegenwoordigt de Id van het object waarvan ik de details wil ophalen.
+- Ik gebruik hiervoor een `template literal` om de url te definieren en voeg de waarde van `objectId` dynamisch tie aan de url met `${objectId}`.
 
-- `objectId` is een parameter die de ID van het kunstwerk vertegenwoordigt.
-
-- `objectUrl `maakt de URL aan voor het ophalen van de details van een specifiek kunstwerk door de objectId parameter toe te voegen.
-
-- `data `retourneert de opgehaalde data.
+Vervolgens doet de `fetchJson helper functie`  een fetch aanroep naar de dynamisch gegenereerde url `(objectUrl)`.
+- De` await` wacht tot de data is opgehaald en nadat de data is opgehaald, wordt de volledige `data geretourneerd`. Dit bevat de details van het object.
 
 </details>
 
