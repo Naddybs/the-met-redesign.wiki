@@ -260,4 +260,13 @@ app.get('/department/:id', async (req, res) => {
 });
 ```
 ### Code uitleg
+Eerst definieer ik een route voor het pad /department/:id. Het :id gedeelte is een routeparameter. Het staat voor een dynamische waarde die kan veranderen, bijvoorbeeld /department/6 of /department/10.
+- Vervolgens maak ik een asynchrone functie die een req ontvangt en res terugstuurt.
 
+Ik definieer vervolgens departmentId wat gelijk is aan de waarde van req.param.id. 
+- req.param.id haalt de waarde van de parameter id uit de url op. Dus als de url /department/6 is dan is departmentId gelijk aan 6
+
+Ik roep daarna de fetchDepartmentObjects functie aan met de parameter departmentId om de object ID's op te halen.
+- Dit houdt in dat de lijst van objecten die bij een specifieke afdeling horen worden opgehaald.
+
+Voor elke object ID in objectIDs wordt de functie fetchObjectDetails(id) aangeroepen om de details van dat specifieke object op te halen
