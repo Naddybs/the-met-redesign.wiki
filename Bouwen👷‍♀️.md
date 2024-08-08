@@ -235,8 +235,26 @@ app.get('/', async (req, res) => {
 ### Wat gebeurd er dus precies? 
 Wanneer de hoofdpagina wordt bezocht, roept de route handler de `fetchDepartments functie` aan die ik eerder heb gedefinieerd. De `fetchDepartments functie` doet een `fetch aanroep` naar de url van de met API om afdelingen op te halen. De `respons` van de API wordt omgezet naar` JSON `en de lijst van afdelingen `(data.departments)` wordt teruggegeven. Tot slot wordt de lijst van afdelingen doorgeggeven aan de `index.ejs template en gerenderd` in de HTML pagina .
 
+Als een gebruiker de hoofdpagina bezoekt, ziet hij dit:
 <img width="367" alt="Schermafbeelding 2024-08-08 om 19 39 07" src="https://github.com/user-attachments/assets/315e2520-f739-435d-9e84-643f33c71016">
 
 ***
+## Route: afdelingen pagina ('/department/:id')
 
+Nu wil ik ervoor zorgen dat als een gebruiker op een afdeling klikt, hij naar een pagina wordt geleid waar de kunstwerken van die specifieke afdeling worden weergegeven.
+
+```server.js
+app.get('/department/:id', async (req, res) => {
+  const departmentId = req.params.id;
+  const objectIDs = await fetchDepartmentObjects(departmentId);
+
+  const objects = await Promise.all(objectIDs.map(async (id) => {
+    return await fetchObjectDetails(id);
+  }));
+
+  const departments = await fetchDepartments();
+  res.render('index', { departments, objects });
+});
+```
+### Code uitleg
 
