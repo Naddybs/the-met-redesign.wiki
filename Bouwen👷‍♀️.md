@@ -217,7 +217,7 @@ Vervolgens doet de `fetchJson helper functie`  een fetch aanroep naar de dynamis
 ***
 
 # Routes definiëren 
-`### 7 & 8 augustus`
+### `7 & 8 augustus`
 [Routes & index commit](https://github.com/Naddybs/the-met-redesign/commit/4b487ee0bbf599cc917160d4285b0dc739455689)
 
 Routes bepalen hoe de server moet reageren op verschillende url paden die de gebruiker bezoekt. Ik leg hieronder verder uit hoe ik routes definieer en gebruik.
