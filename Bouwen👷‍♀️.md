@@ -272,3 +272,13 @@ Daarna wordt de fetchDepartmentObjects functie aangeroepen met de parameter depa
 Voor elke object ID in objectIDs wordt de functie fetchObjectDetails(id) aangeroepen om de details van dat specifieke object op te halen.
 
 Tot slot wordt fetchDepartments() opnieuw aangeroepen om de lijst van afdelingen op te halen. Dit zorgt ervoor dat de meest recente lijst van afdelingen wordt weergegeven, voor het geval het is bijgewerkt.
+
+***
+# Dynamisch weergeven van data
+
+Wanneer een gebruiker op een afdeling klikt, wordt de route '/department/:id' aangeroepen. Deze route haalt de objecten van de betreffende afdeling op en rendert de index.ejs pagina opnieuw met de opgehaalde data. Ik gebruik in de index.ejs EJS syntaxis om de afdelingen en objecten + details dynamisch weer te geven.
+
+De index.ejs wordt gerenderd met met twee variabelen: departments en objects. Deze variabelen bevatten de lijst van afdelingen en de details van de objecten.
+
+Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de gegevens die je nodig hebt. De structuur en naamgeving van deze gegevens wordt bepaald door de API.
+
