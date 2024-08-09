@@ -282,3 +282,6 @@ De index.ejs wordt gerenderd met met twee variabelen: departments en objects. De
 
 Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de gegevens die je nodig hebt. De structuur en naamgeving van deze gegevens wordt bepaald door de API.
 
+# Pagina's scheiden eerste laag PE
+### `9 augustus`
+[Artikel ARIA](https://trjones.dev/posts/the-difference-between-aria-label-aria-labelledby-and-aria-describedby/)
