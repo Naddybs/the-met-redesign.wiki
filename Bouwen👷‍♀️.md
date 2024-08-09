@@ -1,6 +1,3 @@
-.
-
-
 ## Package json aangemaakt
 ### `2 augustus`
 
@@ -284,4 +281,7 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 
 # Pagina's scheiden eerste laag PE
 ### `9 augustus`
+
+[Routes afgerond + index correct gerenderd](https://github.com/Naddybs/the-met-redesign/commit/7e5f6c0780a29099da3c5c2bcc59f7d34194833a).
+
 [Artikel ARIA](https://trjones.dev/posts/the-difference-between-aria-label-aria-labelledby-and-aria-describedby/)
