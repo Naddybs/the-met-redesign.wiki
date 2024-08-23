@@ -374,6 +374,57 @@ Dit haalt twee HTML elementen op met de getElementById, het select element waari
 - Hier voeg ik een eventListener toe aan het filter element. De code binnen deze functie wordt uitgevoerd elke keer als de gebruiker de afdeling in de dropdown verandert. Het change event wordt geactiveerd wanneer de gebruiker een andere optie kiest in de dropdown.
 - vervolgens wordt de waarde opgehaald van de geselecteerde optie in de dropdown (een specifiek departmentID).
 
+```JavaScript
+if (!departmentId) return;
+```
+
+- Dit controleert of de gebruiker een geldige afdeling heeft geselecteerd. Als er geen geldige keuze is gemaakt, stopt de functie met uitvoeren om te voorkomen dat er onnodige handelingen worden gemaakt als er niets is geselecteerd.
+
+```JavaScript
+const response = await fetch(`/filter?departmentId=${departmentId}`);
+```
+
+- Hier wordt een fetch aanvraag naar de server gedaan met de geselecteerde departmentId als query parameter. Deze aanvraag haalt de kunstwerken op die bij de gekozen afdeling horen.
+
+```Javascript
+        const objects = await response.json();
+```
+- Nadat de gegevens zijn opgehaald van de server, worden deze omgezet in een JS object. Dit object bevat de kunstwerken die zijn gefilterd op basis van de gekozen afdeling.
+
+```JavaScript
+artworksGallery.innerHTML = '';
+```
+- Dit zorgt ervoor dat de huidige kunstwerken in de gallerij worden gewist, zodat er ruimte is voor de nieuwe gefilterde resultaten.
+
+```JavaScript
+        objects.forEach(object => {
+            const artworkItem = document.createElement('li');
+            artworkItem.classList.add('artwork-item');
+            artworkItem.innerHTML = `
+                <img src="${object.primaryImageSmall}" alt="${object.title} by ${object.artistDisplayName}">
+                <figcaption class="overlay">
+                    <h3>${object.title}</h3>
+                    <p>${object.artistDisplayName} - ${object.objectDate}</p>
+                    <a href="/artwork/${object.objectID}" class="explore-button">Bekijk Kunstwerk</a>
+                </figcaption>
+            `;
+            artworksGallery.appendChild(artworkItem);
+        });
+```
+Deze code zorgt ervoor dat wanneer een gebruiker een afdeling selecteert via de filter, alleen de kunstwerken van die specifieke afdeling worden weergegeven.
+
+Hoe werkt het?
+
+- De forEach loopt door elke kunstwerk (elk object in de objects array) in de lijst. 
+- De createElement('li') maakt een nieuw HTML element, de list item die elk kunstwerk representeert. 
+- De classList.add('artwork-item') geeft nadat het li element is gemaakt het een css class genaamd artwork-item. Dit zorgt ervoor dat het element wordt gestyled volgens de stijen die ik heb gedefinieerd in mijn css.
+- Met innerHTML voeg ik de HTML toe aan het list item. dit omvat de img, titel, naam van de kunstenaar en een knop om het volledige kunstwerk te bekijken.
+- appendChild(artworkItem) dit zorgt ervoor dat het nieuw gemaakte list item wordt toegevoegd aan de bestaande gallerij op de pagine (artworksGallery).
+
+
+
+
+
 
 
 
