@@ -285,3 +285,101 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 [Routes afgerond + index correct gerenderd](https://github.com/Naddybs/the-met-redesign/commit/7e5f6c0780a29099da3c5c2bcc59f7d34194833a).
 
 [Artikel ARIA](https://trjones.dev/posts/the-difference-between-aria-label-aria-labelledby-and-aria-describedby/)
+
+
+
+***
+# Filterfunctie toevoegen 
+Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
+
+Ik heb hiervoor een route op de server ingesteld die reageert wanneer een gebruiker een specifieke afdeling kiest. Als de gebruiker op een afdeling drukt wordt een verzoek naar de server gestuurd met de ID van die afdeling met GET. De server kijkt naar de ID van die afdeling en gebruikt deze om de juiste kunstwerken op te halen die bij die afdeling horen. De server stuurt tot slot de kunstwerken terug naar de browser zodat de gebruiker de gefilterde kunstwerken kan zien.
+
+```server.js
+// Route voor het filteren van objecten op basis van afdeling
+// - Hier definieer ik een route voor het filteren van objecten op basis van afdeling
+// - een query parameter is vereist om de afdeling te identificeren
+// - als de query parameter niet is opgegeven, retourneer een foutmelding
+// - als de query parameter is opgegeven, haal de objecten op die overeenkomen met de afdeling
+app.get('/filter', async (req, res) => {
+    const { departmentId } = req.query;
+    if (!departmentId) {
+      return res.status(400).json({ error: 'Department ID is required' });
+    }
+  });
+```
+- app.get('/filter'..) is de route op de server die wordt geactiveerd wanneer de gebruiker een afdeling selecteerd.
+
+Wat is een query parameter?
+Wanneer je een website bezoekt en bepaalde gegevens via de url doorgeeft, gebeurt dit met een query parameter. Een query parameter is een stukje informatie dat aan het einde van een url wordt toegevoegd na een vraagteken.
+
+Voorbeeld:
+
+De query parameter "departmentId=5" geeft aan dat je informatie wil opvragen voor afdeling 5. Het gedeelte voor het = teken is de naam van de parameter departmentID en na het = teken is de waarde van de parameter dus 5.
+
+Wat doet de code?
+
+const{departmentID} = req.query;
+ deze code is een techniek in javascript om waarden uit een object op een handige manier op te halen. Het zorgt ervoor dat je niet telkens naar het object hoeft te verwijzen om de waarde te krijgen. req.query is een object dat alle query parameters bevat die in de url zijn opgegeven.
+
+- De if statement gebruik ik om te controleren of departmentID niet bestaat of leeg is, !departmentID oftewel als er geen departmentID wordt er een reactie teruggestuurd met dat er een fout is opgetreden.
+
+Filter dropdown
+
+```index.ejs
+<section class="filter-section sticky-filter">
+    <form class="filter-form">
+        <label for="department-filter">Filter by Department:</label>
+        <select id="department-filter" aria-label="Department filter">
+            <option value="">Select Department</option>
+            <% departments.forEach(department => { %>
+                <option value="<%= department.departmentId %>"><%= department.displayName %></option>
+            <% }) %>
+        </select>
+    </form>
+</section>
+```
+Ik heb een formulier gemaakt die de dropdown bevat waaruit de gebruiker een afdeling kan selecteren. 
+
+ik heb eerst een container aangemaakt voor het filterformulier. Label geeft een beschrijving aan het select element en het select element is een dropdown menu waarin alle afdelingen worden weergegeven. Elk option element binnen de select tag vertegenwoordigt een afdeling die de gebruiker kan selecteren. De value van elke option is de unieke ID van de afdeling (departmentID) en de tekst binnen het option element is de naam van de afdeling (displayName).
+
+dynamisch laden van afdelingen:
+
+```index.ejs
+<% departments.forEach(department => { %>
+    <option value="<%= department.departmentId %>"><%= department.displayName %></option>
+<% }) %>
+```
+
+EJS wordt hier gebruikt om door de lijst van afdelingen te lopen. De forEach loop loopt door elke afdeling in de departments array. Voor elke afdeling wordt een nieuwe option tag gegenereerd met de juiste value (departmentID) en de naam van de afdeling (displayName) als tekst.
+
+Javascript 
+
+hoe werkt het filtersysteem?
+
+```JavaScript
+document.addEventListener('DOMContentLoaded', () => {
+```
+Dit zorgt ervoor dat alles binnen de functie pas wordt uitgevoerd nadat de volledige HTML pagina is geladen.
+
+```JavaScript
+    const departmentFilter = document.getElementById('department-filter');
+    const artworksGallery = document.getElementById('artworks-gallery');
+```
+Dit haalt twee HTML elementen op met de getElementById, het select element waarin de gebruiker een afdeling kan kiezen. En de gallerij waarin de kunstwerken worden getoond.
+
+```JavaScript
+    departmentFilter.addEventListener('change', async () => {
+        const departmentId = departmentFilter.value;
+```
+- Hier voeg ik een eventListener toe aan het filter element. De code binnen deze functie wordt uitgevoerd elke keer als de gebruiker de afdeling in de dropdown verandert. Het change event wordt geactiveerd wanneer de gebruiker een andere optie kiest in de dropdown.
+- vervolgens wordt de waarde opgehaald van de geselecteerde optie in de dropdown (een specifiek departmentID).
+
+
+
+
+
+
+
+
+
+
