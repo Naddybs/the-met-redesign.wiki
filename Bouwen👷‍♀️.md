@@ -330,6 +330,9 @@ Ik heb inplaats van meerdere if statements in de ejs template, een functie aange
 
 
 # `Filterfunctie toevoegen `
+### `22+23 augustus`
+[Commit filtersysteem](https://github.com/Naddybs/the-met-redesign/commit/07cba7b5d37a239145232c7ac5128fe9f21f67e3)
+
 Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
 
 Ik heb hiervoor een route op de server ingesteld die reageert wanneer een gebruiker een specifieke afdeling kiest. Als de gebruiker op een afdeling drukt wordt een verzoek naar de server gestuurd met de ID van die afdeling met GET. De server kijkt naar de ID van die afdeling en gebruikt deze om de juiste kunstwerken op te halen die bij die afdeling horen. De server stuurt tot slot de kunstwerken terug naar de browser zodat de gebruiker de gefilterde kunstwerken kan zien.
