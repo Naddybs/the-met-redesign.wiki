@@ -324,6 +324,10 @@ Ik heb inplaats van meerdere if statements in de ejs template, een functie aange
 * [Hoe gebruik je het -Uitleg](https://www.digitalocean.com/community/tutorials/how-to-use-the-switch-statement-in-javascript)
 
 ***
+# `Progressive enhancement- functionaliteiten`
+
+***
+
 # Afdelingen pagina enhancen met css
 ### `19 augustus`
 [commit - mobile accordion ](https://github.com/Naddybs/the-met-redesign/commit/46a99f57ed8b392567abc46b9956e2d29e47ab4f)
