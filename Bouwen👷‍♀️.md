@@ -591,6 +591,9 @@ document.addEventListener('DOMContentLoaded', () => {
 - als laatste wordt na verzending de knop teruggezet naar zijn oorspronkelijke staat en wordt de knop dus weer actief. Hierdoor kan de gebruiker het formulier opnieuw gebruiken zonder de pagina te refreshen.
 
 
+***
+
+# Toegankelijkheid & performance 
 
 
 
