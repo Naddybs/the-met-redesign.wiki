@@ -1,67 +1,48 @@
-# `Definition of Done:`
+# Iteratie
 
-[Live link website BNR](proof-of-concept-0ln5.onrender.com)
+## `Analysefase: inventariseren wat er moet gebeuren`
+In de analysefase heb ik de opdracht grondig geanalyseerd om een duidelijk beeld te krijgen van wat er precies gedaan moest worden. Ik ben begonnen met het onderzoeken van de The Met API om te bepalen welke data beschikbaar is en hoe ik deze kan gebruiken op mijn website. Hierbij heb ik aandacht besteed aan de verschillende endpoints die The Met API biedt, zoals afdelingen, objecten, en kunstwerkdetails. Door deze API grondig te onderzoeken, kon ik bepalen welke gegevens ik nodig had om de verschillende pagina's op mijn website te vullen.
 
-### `Je toont aan dat je in de analysefase verschillende methoden en technieken hebt ingezet om te inventariseren wat er moet gebeuren`
+Daarnaast heb ik de huisstijl van The Met geanalyseerd om ervoor te zorgen dat mijn ontwerp in lijn is met de visuele identiteit van het museum. Dit hielp me bij het maken van cruciale ontwerpkeuzes, zoals de kleurenschema's, typografie en algemene lay-out van de website.
 
-Bewijslast:
-
-[Analyseren 🔍](https://github.com/Naddybs/proof-of-concept/wiki/Analyseren-%F0%9F%94%8D)
-[Interface audit & living styleguide](https://github.com/Naddybs/proof-of-concept/wiki/Interface-audit-&-living-styleguide)
-
-`Uitleg:`
-
-In de analysefase heb ik gebruik gemaakt van verschillende methoden en technieken om te analyseren wat er moest gebeuren. Ik heb de briefing en debriefing toegepast om duidelijkheid te krijgen over de projectdoelen en verwachtingen. Daarnaast heb ik een interface inventory gemaakt en hiervoor de BNR brandguide gebruikt om ervoor te zorgen dat mijn oplossing voldoet aan de huisstijl.
+Bewijs: Documentatie van API-analyse, lijst met benodigde gegevens, huisstijlrichtlijnen.
 
 ***
 
-### `Je toont aan dat je in de ontwerpfase verschillende methoden en technieken hebt ingezet die ervoor zorgen dat je precies weet wat je moet bouwen`
+## `Ontwerpfase: methoden en technieken voor het ontwerp`
+Tijdens de ontwerpfase heb ik verschillende methoden en technieken gebruikt om een duidelijk beeld te krijgen van wat ik moest bouwen. Ik heb wireframes gemaakt om de lay-out en structuur van de pagina's te visualiseren, inclusief de hoofdstructuur van de hoofdpagina, de afdelingenpagina en de detailpagina voor kunstwerken. Deze wireframes dienden als blauwdruk voor de ontwikkeling van de website en hielpen mij bij het maken van beslissingen over de plaatsing van inhoud en navigatie-elementen.
 
-Bewijslast:
+Daarnaast heb ik een sitemap en dataflow-diagrammen gemaakt om de interactie tussen de verschillende pagina's en de API's te begrijpen. Hierdoor kon ik zien hoe de gegevens door het systeem zouden stromen en welke routes ik moest definiëren om de website te laten werken. Dit proces zorgde ervoor dat ik de code goed kon structureren en organiseren.
 
-[Ontwerpen👩‍🎨](https://github.com/Naddybs/proof-of-concept/wiki/Ontwerpen%F0%9F%91%A9%E2%80%8D%F0%9F%8E%A8)
-
-`Uitleg:`
-
-In de ontwerpfase heb ik verschillende methoden en technieken ingezet om precies te weten wat er gebouwd moest worden. Tijdens het genereren van ideeën heb ik lo-fi, hi-fi, wireflow, breakdwn schetsen en prototypes gemaakt. Deze schetsen hielpen om een visueel beeld te krijgen van het eindproduct en dienden als basis voor het bouwen ervan. 
+Bewijs: Wireframes, sitemap, dataflow-diagrammen.
 
 ***
 
-### `Je toont aan dat je in de bouwfase verschillende methoden en technieken hebt ingezet om het ontwerp te realiseren`
+## `Bouwfase: Realiseren van het ontwerp`
+In de bouwfase heb ik de wireframes en technische schema's uit de ontwerpfase omgezet in daadwerkelijke code. Ik ben begonnen met het opzetten van de serverstructuur met behulp van Node.js en Express, en heb EJS gebruikt als templating engine om dynamische inhoud te genereren op basis van de gegevens die ik ophaalde via The Met API.
 
-Bewijslast:
+Ik implementeerde verschillende frontend functionaliteiten, zoals het filteren van kunstwerken op afdeling, door JavaScript toe te voegen aan de website. Deze functionaliteiten zorgen voor een dynamische gebruikerservaring en maken het mogelijk om op een interactieve manier door de kunstwerken van The Met te navigeren. Bovendien heb ik de website progressively enhanced door ervoor te zorgen dat de basisfunctionaliteit werkt zonder JavaScript, maar dat gebruikers met JavaScript-ondersteuning extra functionaliteiten krijgen.
 
-[Bouwen👷‍♀️](https://github.com/Naddybs/proof-of-concept/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F)
-
-`Uitleg:`
-
-In de bouwfase heb ik verschillende methoden en technieken ingezet om het ontwerp te realiseren. Ik heb principes en conventies opgesteld en toegepast en gedocumenteerd, hieruit kan je zien dat ik gebruik heb gemaakt van verschillende bouwtechnieken en methoden om mijn ontwerp tot een werkend product te maken.
+Bewijs: Serveropzet, API-integraties, implementatie van frontend functionaliteiten.
 
 ***
 
-### `Je toont aan dat je in de testfase verschillende methoden en technieken hebt ingezet om het ontwerp te testen en verbeteren`
+## `Testfase: testen en verbeteren van het ontwerp`
+Tijdens de testfase heb ik verschillende methoden en technieken ingezet om de website te testen en te verbeteren. Allereerst heb ik een gebruikerstest uitgevoerd waarin ik mijn zus als testpersoon heb gevraagd om de website te gebruiken en feedback te geven op de navigatie en toegankelijkheid. Op basis van haar feedback, zoals dat de afdelingenpagina op een telefoon onoverzichtelijk was, heb ik een accordion toegevoegd voor de mobiele weergave om de gebruiksvriendelijkheid te verbeteren.
 
-Bewijslast:
+Daarnaast heb ik de website getest op toegankelijkheid en performance door tools zoals Lighthouse te gebruiken. Hierbij kwam naar voren dat er ruimte was voor verbetering, bijvoorbeeld door afbeeldingen te comprimeren en tekstcompressie toe te passen. Deze aanpassingen hebben bijgedragen aan een betere gebruikerservaring en snellere laadtijden.
 
-[Testen](https://github.com/Naddybs/proof-of-concept/wiki/Testen)
-
-`Uitleg:`
-
-In de testfase heb ik verschillende methoden en technieken gebruikt om het ontwerp te testen en te verbeteren. In de documentatie kan je lezen welke tests zijn uitgevoerd en wat de resultaten waren.
+Bewijs: Gebruikerstests, Lighthouse-rapporten, implementatie van verbeteringen.
 
 ***
 
-### `Je toont aan dat je in de integratiefase verschillende methoden en technieken hebt ingezet om je website live te zetten`
+## `Integratiefase: live zetten van de website`
+In de integratiefase heb ik mijn website live gezet via de hostingdienst Render. Om de website online te krijgen, heb ik de nodige commando's in de terminal uitgevoerd om mijn Express-app te starten en ervoor te zorgen dat alle routes correct werden weergegeven. Daarnaast heb ik ervoor gezorgd dat de website na de livegang goed functioneerde door eventuele problemen op te lossen die zich tijdens het deployen voordeden.
 
-Bewijslast:
+Door de website live te zetten, heb ik de laatste stap genomen om mijn project toegankelijk te maken voor het publiek. Ik heb ervoor gezorgd dat de functionaliteiten die ik tijdens de bouw- en testfase heb geïmplementeerd, correct werken in de live-omgeving en dat de website op verschillende apparaten en schermgroottes goed presteert.
 
-[Integreren ✅](https://github.com/Naddybs/proof-of-concept/wiki/Integreren-%E2%9C%85)
+Bewijs: Commando’s voor deployen, live-website, feedback op live-omgeving.
 
-`Uitleg:`
-
-In de integratiefase heb ik verschillende technieken gebruikt om mijn website live te zetten. De documentatie bevat een korte samenvatting van de stappen die ik heb genomen om de site live te zetten, incl de installatie van de benodigde software via de terminal.
-
-***
-
+Deze stappen tonen aan dat ik in elke fase van het projectmethoden en technieken heb ingezet die nodig zijn om een kwalitatief hoogwaardig eindproduct te leveren dat voldoet aan de verwachtingen van de eindgebruikers en de opdrachtgever.
 
 
