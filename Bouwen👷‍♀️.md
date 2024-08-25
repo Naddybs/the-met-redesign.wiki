@@ -308,7 +308,8 @@ Doormiddel van de if else statement heb ik specifieke afbeeldingen uit mijn asse
 Alhoewel dit een manier is vind ik het teveel code en is mijn index niet meer overzichtelijk.
 
 ## 2. Switch, case & return
-[Commit switch, case & return](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
+
+[Switch, case & return](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
 
 Ik heb inplaats van meerdere if statements in de ejs template, een functie aangemaakt genaamd departmentImage. Die zorgt ervoor dat de juiste afbeelding wordt weergegeven voor elke afdeling.
 
