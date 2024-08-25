@@ -328,10 +328,12 @@ Ik heb inplaats van meerdere if statements in de ejs template, een functie aange
 ### `19 augustus`
 [commit - mobile accordion ](https://github.com/Naddybs/the-met-redesign/commit/46a99f57ed8b392567abc46b9956e2d29e47ab4f)
 
+Ik heb een accordion gemaakt voor de mobiele versie van de afdelingenpagina doormiddel van radio buttons en labels. De `radio buttons` worden gebruikt om te bepalen welke section van de accordion geopend is, je kan er maar 1 tegelijk selecteren. Door `de labels `te koppelen aan de radio buttons, kunnen gebruikers klikken om een afdelings section te openen of sluiten. Met de `:checked pseudo selector` wordt de inhoud van de accordion zichtbaar wanneer de bijbehorende radio button is geselecteerd. Het is dus functioneel zonder afhankelijk te zijn van javaScript.
 
 
 
 
+***
 
 # `Filterfunctie toevoegen `
 ### `22+23 augustus`
