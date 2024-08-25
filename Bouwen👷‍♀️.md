@@ -289,7 +289,7 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 
 
 ***
-# Filterfunctie toevoegen 
+# `Filterfunctie toevoegen `
 Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
 
 Ik heb hiervoor een route op de server ingesteld die reageert wanneer een gebruiker een specifieke afdeling kiest. Als de gebruiker op een afdeling drukt wordt een verzoek naar de server gestuurd met de ID van die afdeling met GET. De server kijkt naar de ID van die afdeling en gebruikt deze om de juiste kunstwerken op te halen die bij die afdeling horen. De server stuurt tot slot de kunstwerken terug naar de browser zodat de gebruiker de gefilterde kunstwerken kan zien.
@@ -309,21 +309,22 @@ app.get('/filter', async (req, res) => {
 ```
 - app.get('/filter'..) is de route op de server die wordt geactiveerd wanneer de gebruiker een afdeling selecteerd.
 
-Wat is een query parameter?
+### Wat is een query parameter?
 Wanneer je een website bezoekt en bepaalde gegevens via de url doorgeeft, gebeurt dit met een query parameter. Een query parameter is een stukje informatie dat aan het einde van een url wordt toegevoegd na een vraagteken.
 
-Voorbeeld:
+`Voorbeeld:`
 
-De query parameter "departmentId=5" geeft aan dat je informatie wil opvragen voor afdeling 5. Het gedeelte voor het = teken is de naam van de parameter departmentID en na het = teken is de waarde van de parameter dus 5.
+- De query parameter "departmentId=5" geeft aan dat je informatie wil opvragen voor afdeling 5. Het gedeelte voor het = teken is de naam van de parameter departmentID en na het = teken is de waarde van de parameter dus 5.
 
-Wat doet de code?
+`Wat doet de code?`
 
-const{departmentID} = req.query;
- deze code is een techniek in javascript om waarden uit een object op een handige manier op te halen. Het zorgt ervoor dat je niet telkens naar het object hoeft te verwijzen om de waarde te krijgen. req.query is een object dat alle query parameters bevat die in de url zijn opgegeven.
+- `const{departmentID} = req.query;`
 
-- De if statement gebruik ik om te controleren of departmentID niet bestaat of leeg is, !departmentID oftewel als er geen departmentID wordt er een reactie teruggestuurd met dat er een fout is opgetreden.
+Deze code is een techniek in javascript om waarden uit een object op een handige manier op te halen. Het zorgt ervoor dat je niet telkens naar het object hoeft te verwijzen om de waarde te krijgen. `req.query` is een object dat alle` query parameters `bevat die in de url zijn opgegeven.
 
-Filter dropdown
+- De `if statement` gebruik ik om te controleren of `departmentID` niet bestaat of leeg is, `!departmentID` oftewel als er geen departmentID is wordt er een reactie teruggestuurd met dat er een fout is opgetreden.
+
+### Filter dropdown
 
 ```index.ejs
 <section class="filter-section sticky-filter">
@@ -340,9 +341,9 @@ Filter dropdown
 ```
 Ik heb een formulier gemaakt die de dropdown bevat waaruit de gebruiker een afdeling kan selecteren. 
 
-ik heb eerst een container aangemaakt voor het filterformulier. Label geeft een beschrijving aan het select element en het select element is een dropdown menu waarin alle afdelingen worden weergegeven. Elk option element binnen de select tag vertegenwoordigt een afdeling die de gebruiker kan selecteren. De value van elke option is de unieke ID van de afdeling (departmentID) en de tekst binnen het option element is de naam van de afdeling (displayName).
+Ik heb eerst een container aangemaakt voor het filterformulier. `Label` geeft een beschrijving aan het `select element` en het select element is een dropdown menu waarin alle afdelingen worden weergegeven. Elk `option element` binnen de select tag vertegenwoordigt een afdeling die de gebruiker kan selecteren. De value van elke option is de unieke ID van de afdeling (departmentID) en de tekst binnen het option element is de naam van de afdeling (displayName).
 
-dynamisch laden van afdelingen:
+### Dynamisch laden van afdelingen:
 
 ```index.ejs
 <% departments.forEach(department => { %>
@@ -350,11 +351,11 @@ dynamisch laden van afdelingen:
 <% }) %>
 ```
 
-EJS wordt hier gebruikt om door de lijst van afdelingen te lopen. De forEach loop loopt door elke afdeling in de departments array. Voor elke afdeling wordt een nieuwe option tag gegenereerd met de juiste value (departmentID) en de naam van de afdeling (displayName) als tekst.
+EJS wordt hier gebruikt om door de lijst van afdelingen te lopen. De `forEach loop` loopt door elke afdeling in de departments` array`. Voor elke afdeling wordt een nieuwe` option tag` gegenereerd met de juiste `value` (departmentID) en de naam van de afdeling (displayName) als tekst.
 
-Javascript 
+## Javascript 
 
-hoe werkt het filtersysteem?
+`Hoe werkt het filtersysteem?`
 
 ```JavaScript
 document.addEventListener('DOMContentLoaded', () => {
