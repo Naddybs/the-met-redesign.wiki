@@ -394,6 +394,7 @@ Ik heb eerst een container aangemaakt voor het filterformulier. `Label` geeft ee
 EJS wordt hier gebruikt om door de lijst van afdelingen te lopen. De `forEach loop` loopt door elke afdeling in de departments` array`. Voor elke afdeling wordt een nieuwe` option tag` gegenereerd met de juiste `value` (departmentID) en de naam van de afdeling (displayName) als tekst.
 
 ## Javascript 
+[DOM manipulation -uitleg](https://www.freecodecamp.org/news/dom-manipulation-in-javascript/)
 
 ### Hoe werkt het filtersysteem? -samenvatting
 
