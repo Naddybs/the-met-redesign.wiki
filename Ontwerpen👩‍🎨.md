@@ -21,6 +21,10 @@ Om de structuur van de website te definiëren, heb ik een sitemap gemaakt. Dit h
 
 Tijdens het project heb ik schetsen gemaakt met behulp van Figma om een overzicht te krijgen van de structuur en lay-out van de website. Deze wireframes dienden als opzet bij het ontwerpen van de pagina’s en bij het bepalen van de navigatiestromen. Ik heb deze schetsen later gecombineerd in een wireflow om de navigatie op de website duidelijk te maken en te zien hoe de verschillende pagina’s met elkaar verbonden zijn.
 
+<img width="500" alt="Schermafbeelding 2024-08-25 om 21 42 45" src="https://github.com/user-attachments/assets/7e2b91db-38e4-4e44-8511-47ed33d32521">
+
+[Bekijk hier mijn ontwerpen op Figma](https://www.figma.com/design/eVrGt0uvCHwfENAgh3CDWe/Untitled?t=XTeC7Z3vdTzAP9he-1)
+
 
 ### Huisstijl
 Een van de cruciale ontwerpkeuzes was het consistent toepassen van de huisstijl van The Met Museum. Dit omvatte het gebruik van de kenmerkende kleuren en lettertypen. Door deze consistentie kon ik een website buwen die visueel aantrekkelijk is en vertrouwd aanvoelt voor de gebruiker, wat bijdraagt aan een positieve gebruikerservaring.
