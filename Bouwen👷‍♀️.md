@@ -296,6 +296,12 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 
 ***
 
+# Dynamisch afbeeldingen koppelen aan afdelingen
+### `15 augustus`
+[Commit geprobeerd met if else ](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
+
+
+
 # `Filterfunctie toevoegen `
 Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
 
