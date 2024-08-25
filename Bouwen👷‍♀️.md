@@ -330,6 +330,7 @@ Ik heb inplaats van meerdere if statements in de ejs template, een functie aange
 `3. Gebruik van return:`
 - `Return` stuurt een waarde terug vanuit de functie. Het retourneert de url van de juiste afbeelding die bij het departmentId hoort. Als departmentId gelijk is aan 1, zal de functie '/assets/american-dep.webp' worden "returned"
 
+[Artikel if else VS switch case - Medium](https://medium.com/@michellekwong2/switch-vs-if-else-1d458e7b0711#:~:text=A%20switch%20statement%20works%20much,case%20has%20to%20be%20executed.)
 
 ***
 
