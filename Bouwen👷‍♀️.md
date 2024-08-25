@@ -289,6 +289,13 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 
 
 ***
+
+# PE laag 2 enhancen met css
+### `13+14 augustus`
+[Css commit](https://github.com/Naddybs/the-met-redesign/commit/ccbe1c0f0a7d611811065da0a4855cd84455ae11)
+
+***
+
 # `Filterfunctie toevoegen `
 Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
 
