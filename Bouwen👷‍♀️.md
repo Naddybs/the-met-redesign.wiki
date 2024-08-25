@@ -299,7 +299,7 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 # Dynamisch afbeeldingen koppelen aan afdelingen
 ### `15 augustus`
 [Commit geprobeerd met if else ](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
-
+[commit betere manier gevonden..](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
 
 
 # `Filterfunctie toevoegen `
