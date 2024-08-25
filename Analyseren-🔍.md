@@ -17,13 +17,12 @@ Voor mijn herkansende opdracht ontwerp en bouw ik een website waarbij gebruikers
 
 Het doel van deze opdracht is om een functionele en gebruiksvriendelijke website te bouwen die toegang biedt tot de collectie van The Met, gebruikmakend van hun openbare API. De website moet gebruikmaken van progressive enhancement, en voldoen aan toegankelijkheidsstandaarden.
 
-
-### Plan van aanpak 
-
 ***
 ## Styleguide en merkidentiteit
+[The Met- brandguide](https://www.metmuseum.org/articles/brand-identity)
 
-
-
+<details><summary> Hoe heb ik het toegepast?</summary>
+<img width="691" alt="Schermafbeelding 2024-08-25 om 07 48 41" src="https://github.com/user-attachments/assets/342f412e-c0bc-4295-ae9b-7bbe2c16d520">
+</details>
 
 
