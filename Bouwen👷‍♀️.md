@@ -478,6 +478,54 @@ artworksGallery.innerHTML = '';
 
 </details>
 
+***
+# Email formulier POST
+`24+25 augustus`
+
+Ik heb voor mijn detailpagina een email formulier gebouwd aan de hand van de web3forms API dat gebruiksvriendelijk, toegankelijk en progressively enhanced is. Het formulier biedt duidelijke feedback aan de gebruiker, met duidelijke aanwijzingen tijdens het invullen en verzenden.
+
+Web3forms is een API service die het makkelijk maakt om formulieren te verzenden zonder dat er bavckend voor nodig is. Het enige dat je nodig hebt is een API key, en via een POST verzoek worden de gegevens van het formulier naar de API verzonden en die stuurt het door naar een vooraf ingestelde emailadres.
+
+```index.ejs
+<section class="email-form-section">
+    <h2>Share this Artwork</h2>
+    <form id="email-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="4f79e79f-5c3d-45c0-af69-82f9ce7cb793">
+        <input type="hidden" name="subject" value="Check out this artwork!">
+        <input type="hidden" name="artwork_title" value="<%= object.title %>">
+        <input type="hidden" name="artwork_url" value="https://the-met-redesign.onrender.com/artwork/<%= object.objectID %>">
+        <input type="hidden" name="artwork_image" value="<%= object.primaryImage %>">
+
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="friend-email">Friend's Email:</label>
+        <input type="email" id="friend-email" name="friend-email" required>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" placeholder="Write a personal message..."></textarea>
+
+        <button type="submit">Send</button>
+    </form>
+</section>
+```
+
+- Ik ben begonnen met een form element dat een POST verzoek uitvoert naar de web3forms API. Ik heb een aantal verborgen velden aangemaakt die informatie bevatten zoals de access key, het onderwerp van de email en gegevens over het kunstwerk dat de gebruiker kan delen. 
+- Vervolgens heb ik invoervelden gemaakt waar de gebruiker zijn of haar emailadres invoert, evenals het emaildres van de ontvanger en een optioneel bericht. De velden zijn required dus ze moeten ingevuld worden.
+- Met de submit button dient de gebruiker het formulier in en worden de ingevoerde gegevens verzonden naar de server.
+
+### Javascript enhancing 
+
+- Ik selecteer de elementen uit de DOM, zoals het formulier (email-form), de invoervelden voor de emailadressen (email + friend-email), de verzend knop (submitbutton) dn het feedbacj element (form-feedback).
+- Er is een functie genaamd isValidEmail om te controleren of een ingevoerd emailadres een geldig formaat heeft.
+- Ik heb voor visuele aanwijzingen de functie updateFieldState toegevoegd. Deze functie verandert de kleur van de rand van het invoerveld naar groen als het correct is en naar rood als het ongeldig is.
+- Als de gebruikder het formulier indient, wordt eerst gecontroleerd of beide emailadressen geldig zijn. Als dit het gevak is verandert de tekst op de button naar sending.. en wordt de knop tijdelijk gedeactiveerd zodat het niet meerdere keren wordt verzonden.
+- met behulp van een fetch functie worden de egegevens verzonden en zodra de verzending succesvol is ontvangt de gebruiker een groene melding met dat het succesvol is of bij een fout een rode error melding.
+- als laatste wordt na verzending de knop teruggezet naar zijn oorspronkelijke staat en wordt de knop dus weer actief. Hierdoor kan de gebruiker het formulier opnieuw gebruiken zonder de pagina te refreshen.
+
+
+
+
 
 
 
