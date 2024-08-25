@@ -328,10 +328,14 @@ Ik heb inplaats van meerdere if statements in de ejs template, een functie aange
 ### `19 augustus`
 [commit - mobile accordion ](https://github.com/Naddybs/the-met-redesign/commit/46a99f57ed8b392567abc46b9956e2d29e47ab4f)
 
+### Accordion
 Ik heb een accordion gemaakt voor de mobiele versie van de afdelingenpagina doormiddel van radio buttons en labels. De `radio buttons` worden gebruikt om te bepalen welke section van de accordion geopend is, je kan er maar 1 tegelijk selecteren. Door `de labels `te koppelen aan de radio buttons, kunnen gebruikers klikken om een afdelings section te openen of sluiten. Met de `:checked pseudo selector` wordt de inhoud van de accordion zichtbaar wanneer de bijbehorende radio button is geselecteerd. Het is dus functioneel zonder afhankelijk te zijn van javaScript.
 
+### Pijl animatie
+Om de accordion te verbeteren heb ik een pijl animatie toegevoegd voor `visuele aanwijzing`. Ik heb deze gemaakt door gebruik te maken van het `::after pseudo element`, dat een pijl toevoegt. Met css `transition `heb ik ervoor gezorgd dat er een rotatie plaatsvindt zodra je met je muis over de .collection-card hoverd of focust. Ook verandert hij dan van kleur, wat aangeeft dat de accordion sectie is geopend.
 
-
+### Caroussel vanaf ipad scherm
+Vanaf het ipad scherm heb ik de layout van de pagina aangepast om een carousel weer te geven in plaats van de accordion. Dit heb ik gedaan door binnen een media query de .collection-card elementen te verbergen en de .departments-container zo in te stellen dat deze horizontaal scrollbaar wordt.
 
 ***
 
