@@ -355,7 +355,15 @@ EJS wordt hier gebruikt om door de lijst van afdelingen te lopen. De `forEach lo
 
 ## Javascript 
 
-`Hoe werkt het filtersysteem?`
+### Hoe werkt het filtersysteem? -samenvatting
+
+- De `forEach` loopt door elke kunstwerk (elk object in de objects array) in de lijst. 
+- De `createElement('li')` maakt een nieuw HTML element, de list item die elk kunstwerk representeert. 
+- De `classList.add('artwork-item')` geeft nadat het li element is gemaakt het een css class genaamd artwork-item. Dit zorgt ervoor dat het element wordt gestyled volgens de stijen die ik heb gedefinieerd in mijn css.
+- Met `innerHTML` voeg ik de HTML toe aan het list item. dit omvat de img, titel, naam van de kunstenaar en een knop om het volledige kunstwerk te bekijken.
+- `appendChild(artworkItem)` dit zorgt ervoor dat het nieuw gemaakte list item wordt toegevoegd aan de bestaande gallerij op de pagine (artworksGallery).
+
+<details><summary> Super uitgebreide breakdown 😭</summary>
 
 ```JavaScript
 document.addEventListener('DOMContentLoaded', () => {
@@ -414,13 +422,7 @@ artworksGallery.innerHTML = '';
 ```
 - Deze code zorgt ervoor dat wanneer een gebruiker een afdeling selecteert via de filter, alleen de kunstwerken van die specifieke afdeling worden weergegeven.
 
-### Hoe werkt het? -samenvatting
-
-- De `forEach` loopt door elke kunstwerk (elk object in de objects array) in de lijst. 
-- De `createElement('li')` maakt een nieuw HTML element, de list item die elk kunstwerk representeert. 
-- De `classList.add('artwork-item')` geeft nadat het li element is gemaakt het een css class genaamd artwork-item. Dit zorgt ervoor dat het element wordt gestyled volgens de stijen die ik heb gedefinieerd in mijn css.
-- Met `innerHTML` voeg ik de HTML toe aan het list item. dit omvat de img, titel, naam van de kunstenaar en een knop om het volledige kunstwerk te bekijken.
-- `appendChild(artworkItem)` dit zorgt ervoor dat het nieuw gemaakte list item wordt toegevoegd aan de bestaande gallerij op de pagine (artworksGallery).
+</details>
 
 
 
