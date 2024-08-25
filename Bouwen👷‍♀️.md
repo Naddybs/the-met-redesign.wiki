@@ -1,3 +1,8 @@
+## principes & conventies
+
+***
+
+
 ## Package json aangemaakt
 ### `2 augustus`
 
