@@ -47,3 +47,11 @@ Filterfunctie voor Kunstwerken:
 Ik heb een filterfunctie geïmplementeerd zodat gebruikers kunstwerken van een specifieke afdeling kunnen bekijken zonder steeds terug te moeten keren naar de hoofdpagina. Dit zorgt voor een efficiëntere en intuïtievere navigatie.
 
 Door deze aanpassingen heb ik ervoor gezorgd dat de website beter aansluit bij de behoeften van de gebruiker, met een verbeterde toegankelijkheid en gebruiksvriendelijkheid, vooral op mobiele apparaten.
+
+# Performance & toegankelijkheid
+<img width="1440" alt="Schermafbeelding 2024-08-25 om 22 09 52" src="https://github.com/user-attachments/assets/57de94cb-3753-4efc-a578-89d84f8e027e">
+<img width="1440" alt="Schermafbeelding 2024-08-25 om 22 15 46" src="https://github.com/user-attachments/assets/6c8f67bc-ae06-43ee-99f1-0c8237fb204d">
+
+<img width="1440" alt="Schermafbeelding 2024-08-25 om 22 17 51" src="https://github.com/user-attachments/assets/41cf998d-a246-41e3-94e0-0c6bf5712a4c">
+<img width="1440" alt="Schermafbeelding 2024-08-25 om 22 18 28" src="https://github.com/user-attachments/assets/2315cec9-9669-4527-8701-f46ad79925ec">
+<img width="1440" alt="Schermafbeelding 2024-08-25 om 22 19 01" src="https://github.com/user-attachments/assets/7fa70e27-1f8c-4193-8636-3e214a62a92c">
