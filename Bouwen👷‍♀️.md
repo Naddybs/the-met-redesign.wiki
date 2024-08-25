@@ -286,4 +286,183 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 
 [Artikel ARIA](https://trjones.dev/posts/the-difference-between-aria-label-aria-labelledby-and-aria-describedby/)
 
+***
+***
+# PE laag 2 enhancen met css
+### `13+14 augustus`
+[Css commit](https://github.com/Naddybs/the-met-redesign/commit/ccbe1c0f0a7d611811065da0a4855cd84455ae11)
+***
+# Dynamisch afbeeldingen koppelen aan afdelingen
+### `15 augustus`
+[Commit geprobeerd met if else ](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
+The Met Api biedt geen afbeeldingen die zij gebruiken om de afdelingen te representeren. Om te vermijden dat ik handmatig afbeeldingen moet toevoegen per item ben ik naar manieren gaan zoeken om dit toch dynamisch te doen. Ik heb twee oplossingsrichtingen gevonden:
+## 1. If else binnen de EJS template
+Doormiddel van de if else statement heb ik specifieke afbeeldingen uit mijn assets gekoppeld aan de departmentID's. Dus als departmentId gelijk is aan 6 wordt de afbeelding die bij die afdeling hoort weergegeven.
+Alhoewel dit een manier is vind ik het teveel code en is mijn index niet meer overzichtelijk.
+## 2. Switch, case & return
+[Switch, case & return](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
+Ik heb inplaats van meerdere if statements in de ejs template, een functie aangemaakt genaamd departmentImage. Die zorgt ervoor dat de juiste afbeelding wordt weergegeven voor elke afdeling.
+### Wat is een switch statement?
+- een `switch statement` is een manier om een `variabele te controleren `(departmentImage) en verschillende acties uit te voeren afhankelijk van de waarde van die variabele.
+
+### Wat is Case?
+- `Case` is dan `de mogelijke waarde `van de variabele die je met switch controleert. Als de variabele gelijk is aan de waarde in de case, dan wordt de code dat erna komt uitgevoerd.
+
+### Hoe heb ik het toegepast in mijn code?
+
+`1. Functie aanmaken:`
+- Ik heb een `functie `(departmentImage) aangemaakt die de taak heeft om de juiste afbeelding te koppelen aan een afdeling op basis van het depatmentID.
+
+`2 Gebruik van switch:`
+- Elke `case `komt overeen met de waarde van departmentID, dus als departmentID gelijk is aan 1 wordt de code binnen die case uitgevoerd.
+
+`3. Gebruik van return:`
+- `Return` stuurt een waarde terug vanuit de functie. Het retourneert de url van de juiste afbeelding die bij het departmentId hoort. Als departmentId gelijk is aan 1, zal de functie '/assets/american-dep.webp' worden "returned"
+
+[Artikel if else VS switch case - Medium](https://medium.com/@michellekwong2/switch-vs-if-else-1d458e7b0711#:~:text=A%20switch%20statement%20works%20much,case%20has%20to%20be%20executed.)
+
+***
+
+
+
+
+
+# `Filterfunctie toevoegen `
+Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
+
+Ik heb hiervoor een route op de server ingesteld die reageert wanneer een gebruiker een specifieke afdeling kiest. Als de gebruiker op een afdeling drukt wordt een verzoek naar de server gestuurd met de ID van die afdeling met GET. De server kijkt naar de ID van die afdeling en gebruikt deze om de juiste kunstwerken op te halen die bij die afdeling horen. De server stuurt tot slot de kunstwerken terug naar de browser zodat de gebruiker de gefilterde kunstwerken kan zien.
+
+```server.js
+// Route voor het filteren van objecten op basis van afdeling
+// - Hier definieer ik een route voor het filteren van objecten op basis van afdeling
+// - een query parameter is vereist om de afdeling te identificeren
+// - als de query parameter niet is opgegeven, retourneer een foutmelding
+// - als de query parameter is opgegeven, haal de objecten op die overeenkomen met de afdeling
+app.get('/filter', async (req, res) => {
+    const { departmentId } = req.query;
+    if (!departmentId) {
+      return res.status(400).json({ error: 'Department ID is required' });
+    }
+  });
+```
+- app.get('/filter'..) is de route op de server die wordt geactiveerd wanneer de gebruiker een afdeling selecteerd.
+
+### Wat is een query parameter?
+Wanneer je een website bezoekt en bepaalde gegevens via de url doorgeeft, gebeurt dit met een query parameter. Een query parameter is een stukje informatie dat aan het einde van een url wordt toegevoegd na een vraagteken.
+
+`Voorbeeld:`
+
+- De query parameter "departmentId=5" geeft aan dat je informatie wil opvragen voor afdeling 5. Het gedeelte voor het = teken is de naam van de parameter departmentID en na het = teken is de waarde van de parameter dus 5.
+
+`Wat doet de code?`
+
+- `const{departmentID} = req.query;`
+
+Deze code is een techniek in javascript om waarden uit een object op een handige manier op te halen. Het zorgt ervoor dat je niet telkens naar het object hoeft te verwijzen om de waarde te krijgen. `req.query` is een object dat alle` query parameters `bevat die in de url zijn opgegeven.
+
+- De `if statement` gebruik ik om te controleren of `departmentID` niet bestaat of leeg is, `!departmentID` oftewel als er geen departmentID is wordt er een reactie teruggestuurd met dat er een fout is opgetreden.
+
+### Filter dropdown
+
+```index.ejs
+<section class="filter-section sticky-filter">
+    <form class="filter-form">
+        <label for="department-filter">Filter by Department:</label>
+        <select id="department-filter" aria-label="Department filter">
+            <option value="">Select Department</option>
+            <% departments.forEach(department => { %>
+                <option value="<%= department.departmentId %>"><%= department.displayName %></option>
+            <% }) %>
+        </select>
+    </form>
+</section>
+```
+Ik heb een formulier gemaakt die de dropdown bevat waaruit de gebruiker een afdeling kan selecteren. 
+
+Ik heb eerst een container aangemaakt voor het filterformulier. `Label` geeft een beschrijving aan het `select element` en het select element is een dropdown menu waarin alle afdelingen worden weergegeven. Elk `option element` binnen de select tag vertegenwoordigt een afdeling die de gebruiker kan selecteren. De value van elke option is de unieke ID van de afdeling (departmentID) en de tekst binnen het option element is de naam van de afdeling (displayName).
+
+### Dynamisch laden van afdelingen:
+
+```index.ejs
+<% departments.forEach(department => { %>
+    <option value="<%= department.departmentId %>"><%= department.displayName %></option>
+<% }) %>
+```
+
+EJS wordt hier gebruikt om door de lijst van afdelingen te lopen. De `forEach loop` loopt door elke afdeling in de departments` array`. Voor elke afdeling wordt een nieuwe` option tag` gegenereerd met de juiste `value` (departmentID) en de naam van de afdeling (displayName) als tekst.
+
+## Javascript 
+
+### Hoe werkt het filtersysteem? -samenvatting
+
+- De `forEach` loopt door elke kunstwerk (elk object in de objects array) in de lijst. 
+- De `createElement('li')` maakt een nieuw HTML element, de list item die elk kunstwerk representeert. 
+- De `classList.add('artwork-item')` geeft nadat het li element is gemaakt het een css class genaamd artwork-item. Dit zorgt ervoor dat het element wordt gestyled volgens de stijen die ik heb gedefinieerd in mijn css.
+- Met `innerHTML` voeg ik de HTML toe aan het list item. dit omvat de img, titel, naam van de kunstenaar en een knop om het volledige kunstwerk te bekijken.
+- `appendChild(artworkItem)` dit zorgt ervoor dat het nieuw gemaakte list item wordt toegevoegd aan de bestaande gallerij op de pagine (artworksGallery).
+
+<details><summary> Super uitgebreide breakdown 😭</summary>
+
+```JavaScript
+document.addEventListener('DOMContentLoaded', () => {
+```
+Dit zorgt ervoor dat alles binnen de functie pas wordt uitgevoerd nadat de volledige HTML pagina is geladen.
+
+```JavaScript
+    const departmentFilter = document.getElementById('department-filter');
+    const artworksGallery = document.getElementById('artworks-gallery');
+```
+- Dit haalt twee HTML elementen op met de `getElementById`, het `select element` waarin de gebruiker een afdeling kan kiezen. En de gallerij waarin de kunstwerken worden getoond.
+
+```JavaScript
+    departmentFilter.addEventListener('change', async () => {
+        const departmentId = departmentFilter.value;
+```
+- Hier voeg ik een` eventListener` toe aan het filter element. De code binnen deze functie wordt uitgevoerd elke keer als de gebruiker de afdeling in de dropdown verandert. Het `change event` wordt geactiveerd wanneer de gebruiker een andere optie kiest in de dropdown.
+- vervolgens wordt de `waarde` opgehaald van de geselecteerde optie in de dropdown (een specifiek departmentID).
+
+```JavaScript
+if (!departmentId) return;
+```
+
+- Dit controleert of de gebruiker een geldige afdeling heeft geselecteerd. Als er geen geldige keuze is gemaakt, stopt de functie met uitvoeren om te voorkomen dat er onnodige handelingen worden gemaakt als er niets is geselecteerd.
+
+```JavaScript
+const response = await fetch(`/filter?departmentId=${departmentId}`);
+```
+
+- Hier wordt een `fetch aanvraag` naar de server gedaan met de geselecteerde departmentId als `query parameter`. Deze aanvraag haalt de kunstwerken op die bij de gekozen afdeling horen.
+
+```Javascript
+        const objects = await response.json();
+```
+- Nadat de gegevens zijn opgehaald van de server, worden deze omgezet in een `JS object`. Dit object bevat de kunstwerken die zijn gefilterd op basis van de gekozen afdeling.
+
+```JavaScript
+artworksGallery.innerHTML = '';
+```
+- Dit zorgt ervoor dat de huidige kunstwerken in de gallerij worden gewist, zodat er ruimte is voor de nieuwe gefilterde resultaten.
+
+```JavaScript
+        objects.forEach(object => {
+            const artworkItem = document.createElement('li');
+            artworkItem.classList.add('artwork-item');
+            artworkItem.innerHTML = `
+                <img src="${object.primaryImageSmall}" alt="${object.title} by ${object.artistDisplayName}">
+                <figcaption class="overlay">
+                    <h3>${object.title}</h3>
+                    <p>${object.artistDisplayName} - ${object.objectDate}</p>
+                    <a href="/artwork/${object.objectID}" class="explore-button">Bekijk Kunstwerk</a>
+                </figcaption>
+            `;
+            artworksGallery.appendChild(artworkItem);
+        });
+```
+- Deze code zorgt ervoor dat wanneer een gebruiker een afdeling selecteert via de filter, alleen de kunstwerken van die specifieke afdeling worden weergegeven.
+
+</details>
+
+
+
+
 [Hoe gebruik je het -Uitleg](https://www.digitalocean.com/community/tutorials/how-to-use-the-switch-statement-in-javascript)
