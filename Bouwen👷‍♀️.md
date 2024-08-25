@@ -301,6 +301,37 @@ Wanneer je data ophaalt van een API krijg je JSON response terug. Deze bevat de 
 [Commit geprobeerd met if else ](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
 [commit betere manier gevonden..](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
 
+The Met Api biedt geen afbeeldingen die zij gebruiken om de afdelingen te representeren. Om te vermijden dat ik handmatig afbeeldingen moet toevoegen per item ben ik naar manieren gaan zoeken om dit toch dynamisch te doen. Ik heb twee oplossingsrichtingen gevonden:
+
+### 1. If else binnen de EJS template
+Doormiddel van de if else statement heb ik specifieke afbeeldingen uit mijn assets gekoppeld aan de departmentID's. Dus als departmentId gelijk is aan 6 wordt de afbeelding die bij die afdeling hoort weergegeven.
+
+Alhoewel dit een manier is vind ik het teveel code en is mijn index niet meer overzichtelijk.
+
+### 2. 
+Ik heb inplaats van meerdere if statements in de ejs template, een functie aangemaakt genaamd departmentImage. Die zorgt ervoor dat de juiste afbeelding wordt weergegeven voor elke afdeling.
+
+Wat is een switch statement?
+- een switch statement is een manier om een variabele te controleren (departmentImage) en verschillende acties uit te voeren afhankelijk van de waarde van die variabele.
+
+Wat is Case?
+- Case is dan de mogelijke waarde van de variabele die je met switch controleert. Als de variabele gelijk is aan de waarde in de case, dan wordt de code dat erna komt uitgevoerd.
+
+1. Functie aanmaken:
+Ik heb een functie (departmentImage) aangemaakt die de taak heeft om de juiste afbeelding te koppelen aan een afdeling op basis van het depatmentID.
+
+2 Gebruik van switch:
+Elke case komt overeen met de waarde van departmentID, dus als departmentID gelijk is aan 1 wordt de code binnen die case uitgevoerd.
+
+3. Gebruik van return:
+Return stuurt een waarde terug vanuit de functie. Het retourneert de url van de juiste afbeelding die bij het departmentId hoort. Als departmentId gelijk is aan 1, zal de functie '/assets/american-dep.webp' worden "returned"
+
+
+***
+
+
+
+
 
 # `Filterfunctie toevoegen `
 Ik wil ervoor zorgen dat gebruikers kunstwerken kunnen zien op basis van de afdeling waartoe ze behoren. Dit maakt het makkelijker om te navigeren door kunstwerken van verschillende afdelingen.
