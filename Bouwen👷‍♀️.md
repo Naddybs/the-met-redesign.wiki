@@ -2,9 +2,12 @@
 
 ### Gebruiken van API's & endpoints
 <details><summary>Hoe heb ik dit gedaan?</summary>
-Ik heb gebruik gemaakt van externe API's (The Met Museum API, Web3Forms API) om dynamische data op te halen en deze te implementeren in de website. 
+Ik heb gebruik gemaakt van externe API's (The Met Museum API, Web3Forms API) om dynamische data op te halen en deze te implementeren in de website.
+ 
 - [Voorbeeld data ophalen MET API](https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#1-afdelingen-ophalen)
+
 - [voorbeeld route definieren](https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#hoofdpagina-route)
+
 </details>
 
 
