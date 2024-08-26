@@ -2,7 +2,7 @@
 
 _In de integratiefase heb ik verschillende methoden en technieken gebruikt om mijn website live te zetten. Hieronder leg ik stap voor stap uit hoe ik dit heb gedaan en welke commando's ik in de terminal heb gebruikt._
 
-[Live link website BNR](https://proof-of-concept-0ln5.onrender.com/)
+[Live link The Met redesign](https://the-met-redesign.onrender.com)
 ***
 
 ## Stappen 🚶‍♂️ 
