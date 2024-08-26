@@ -48,6 +48,8 @@ Door deze aanpassingen heb ik ervoor gezorgd dat de website beter aansluit bij d
 ***
 
 # Performance & toegankelijkheid
+Ik heb een een accessibiity test gedaan met behup van lighthouse. De resutaten zijn over het algemeen best goed. Ik kan wel verbeteren op het vlak van performance. Ik kan voor in de toekomst wat meer focussen op het toepassen van manieren om de performance te verbeteren.
+
 <img width="1440" alt="Schermafbeelding 2024-08-25 om 22 09 52" src="https://github.com/user-attachments/assets/57de94cb-3753-4efc-a578-89d84f8e027e">
 <img width="1440" alt="Schermafbeelding 2024-08-25 om 22 15 46" src="https://github.com/user-attachments/assets/6c8f67bc-ae06-43ee-99f1-0c8237fb204d">
 
