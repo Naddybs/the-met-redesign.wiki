@@ -544,10 +544,11 @@ artworksGallery.innerHTML = '';
 ***
 # Email formulier POST
 `24+25 augustus`
+### Laag 1- core functionaity
 
-Ik heb voor mijn detailpagina een email formulier gebouwd aan de hand van de web3forms API dat gebruiksvriendelijk, toegankelijk en progressively enhanced is. Het formulier biedt duidelijke feedback aan de gebruiker, met duidelijke aanwijzingen tijdens het invullen en verzenden.
+Ik heb voor mijn detailpagina een `email formulier` gebouwd aan de hand van de `Web3Forms API` dat gebruiksvriendelijk, toegankelijk en progressively enhanced is. Het formulier biedt duidelijke feedback aan de gebruiker, met duidelijke aanwijzingen tijdens het invullen en verzenden.
 
-Web3forms is een API service die het makkelijk maakt om formulieren te verzenden zonder dat er bavckend voor nodig is. Het enige dat je nodig hebt is een API key, en via een POST verzoek worden de gegevens van het formulier naar de API verzonden en die stuurt het door naar een vooraf ingestelde emailadres.
+`Web3forms` is een API service die het makkelijk maakt om formulieren te verzenden zonder dat er bavckend voor nodig is. Het enige dat je nodig hebt is een API key, en via een POST verzoek worden de gegevens van het formulier naar de API verzonden en die stuurt het door naar een vooraf ingestelde emailadres.
 
 ```index.ejs
 <section class="email-form-section">
@@ -573,9 +574,13 @@ Web3forms is een API service die het makkelijk maakt om formulieren te verzenden
 </section>
 ```
 
-- Ik ben begonnen met een form element dat een POST verzoek uitvoert naar de web3forms API. Ik heb een aantal verborgen velden aangemaakt die informatie bevatten zoals de access key, het onderwerp van de email en gegevens over het kunstwerk dat de gebruiker kan delen. 
-- Vervolgens heb ik invoervelden gemaakt waar de gebruiker zijn of haar emailadres invoert, evenals het emaildres van de ontvanger en een optioneel bericht. De velden zijn required dus ze moeten ingevuld worden.
-- Met de submit button dient de gebruiker het formulier in en worden de ingevoerde gegevens verzonden naar de server.
+- Ik ben begonnen met een `form` element dat een `POST verzoek` uitvoert naar de `Web3forms API`. Ik heb een aantal verborgen velden aangemaakt die informatie bevatten zoals de `access key`, het onderwerp van de email en gegevens over het kunstwerk dat de gebruiker kan delen. 
+- Vervolgens heb ik `invoervelden` gemaakt waar de gebruiker zijn of haar emailadres invoert, evenals het emaildres van de ontvanger en een optioneel bericht. De velden zijn `required` dus ze moeten ingevuld worden.
+- Met de `submit button` dient de gebruiker het formulier in en worden de ingevoerde gegevens verzonden naar de server.
+
+<img width="900" alt="Schermafbeelding 2024-08-25 om 11 56 54" src="https://github.com/user-attachments/assets/09b43426-48fe-418b-a125-875c2e7b5c7f">
+
+<img width="900" alt="Schermafbeelding 2024-08-25 om 11 57 12" src="https://github.com/user-attachments/assets/01f0bbf1-5d0f-42ec-8251-6268c74763ff">
 
 ### Javascript enhancing 
 ```JavaScript
@@ -642,18 +647,16 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 ```
 
-- Ik selecteer de elementen uit de DOM, zoals het formulier (email-form), de invoervelden voor de emailadressen (email + friend-email), de verzend knop (submitbutton) dn het feedbacj element (form-feedback).
-- Er is een functie genaamd isValidEmail om te controleren of een ingevoerd emailadres een geldig formaat heeft.
-- Ik heb voor visuele aanwijzingen de functie updateFieldState toegevoegd. Deze functie verandert de kleur van de rand van het invoerveld naar groen als het correct is en naar rood als het ongeldig is.
-- Als de gebruikder het formulier indient, wordt eerst gecontroleerd of beide emailadressen geldig zijn. Als dit het gevak is verandert de tekst op de button naar sending.. en wordt de knop tijdelijk gedeactiveerd zodat het niet meerdere keren wordt verzonden.
-- met behulp van een fetch functie worden de egegevens verzonden en zodra de verzending succesvol is ontvangt de gebruiker een groene melding met dat het succesvol is of bij een fout een rode error melding.
+- Ik selecteer de elementen uit de `DOM`, zoals het formulier `(email-form`), de invoervelden voor de emailadressen `(email + friend-email)`, de verzend knop (`submitbutton)` dn het feedbacj element `(form-feedback)`.
+- Er is een` functie` genaamd `isValidEmail` om te controleren of een ingevoerd emailadres een geldig formaat heeft.
+- Ik heb voor visuele aanwijzingen de functie `updateFieldState` toegevoegd. Deze functie verandert de kleur van de rand van het invoerveld naar groen als het correct is en naar rood als het ongeldig is.
+- Als de gebruikder het formulier `indient`, wordt eerst `gecontroleerd` of beide emailadressen geldig zijn. Als dit het gevak is verandert de tekst op de button naar `sending..` en wordt de knop tijdelijk gedeactiveerd zodat het niet meerdere keren wordt verzonden.
+- met behulp van een `fetch functie `worden de egegevens verzonden en zodra de verzending succesvol is ontvangt de gebruiker een groene melding met dat het succesvol is of bij een fout een rode error melding.
 - als laatste wordt na verzending de knop teruggezet naar zijn oorspronkelijke staat en wordt de knop dus weer actief. Hierdoor kan de gebruiker het formulier opnieuw gebruiken zonder de pagina te refreshen.
 
-<img width="910" alt="Schermafbeelding 2024-08-25 om 11 56 54" src="https://github.com/user-attachments/assets/09b43426-48fe-418b-a125-875c2e7b5c7f">
+<img width="900" alt="Schermafbeelding 2024-08-26 om 05 39 35" src="https://github.com/user-attachments/assets/69771b9b-03a1-41f3-afdd-d54a0b680ae5">
 
-<img width="1440" alt="Schermafbeelding 2024-08-25 om 11 57 12" src="https://github.com/user-attachments/assets/01f0bbf1-5d0f-42ec-8251-6268c74763ff">
-
-<img width="922" alt="Schermafbeelding 2024-08-26 om 05 17 24" src="https://github.com/user-attachments/assets/1ab1f18a-edfd-43b4-89b2-d9ea16702bde">
+<img width="900" alt="Schermafbeelding 2024-08-26 om 05 17 24" src="https://github.com/user-attachments/assets/1ab1f18a-edfd-43b4-89b2-d9ea16702bde">
 
 
 
