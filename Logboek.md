@@ -11,6 +11,7 @@
 - schetsen 
 
 ### 5 augustus
+[Fetch methode ophalen data](https://github.com/Naddybs/the-met-redesign/commit/325b2c71af2121afc8993a46b165c46fd0bb2f49)
 - Ophalen van data met fetch, routes definieren, data dynamisch weergeven
 - making sense of the code, documenteren van uitleg en begrijpen. 
 
@@ -18,37 +19,53 @@
 schetsen
 
 ### 7 & 8 augustus
+[Routes definieren](https://github.com/Naddybs/the-met-redesign/commit/4b487ee0bbf599cc917160d4285b0dc739455689c)
 - Routes definieren  en index correct renderen.
 - schetsen 
 
 ### 9 augustus
+[Routes definieren & dynamisch data renderen](https://github.com/Naddybs/the-met-redesign/commit/7e5f6c0780a29099da3c5c2bcc59f7d34194833a)
 - routes afgerond, paginas gemaakt, data opgehaald en dynamisch weergegeven per pagina in de index
 - schetsen 
 
 ### 13 & 14 augustus
+[laag 2 enhancen css](https://github.com/Naddybs/the-met-redesign/commit/ccbe1c0f0a7d611811065da0a4855cd84455ae11)
 Pagina 1 enhancen met css, stijlen
 
 ### 15 augustus
+[dynamisch afbeeldingen koppelen - if else](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
+[dynamisch afbeeldingen koppelen- switch case](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
 - dynamisch afbeeldingen koppelen aan afdelingen
 - if else methode geprobeerd in de ejs
 - switch case methode ontdekt, toegepast, afdelingen pagina mooier gemaakt.
+
+### 16 augustus
+[enhancen accordion toegevoegd](https://github.com/Naddybs/the-met-redesign/commit/46a99f57ed8b392567abc46b9956e2d29e47ab4f)
+[pijl animatie - visuele aanwijzing accordion](https://github.com/Naddybs/the-met-redesign/commit/cd5c3ae6e3cdb3bfaf3c30c03f87d49cfee821c4)
+[carousel vanaf ipad scherm - responsiveness](https://github.com/Naddybs/the-met-redesign/commit/bf6d2d1a9d0fd6146737935fbffa892968c9c924)
+- usertest
+- feedback implementeren accordion en caroussel toegevoegd
+- accordion toegevoegd mobiele versie, progressive disclosure
+- enhanced met animaties en pseudo elementen
+- caroussel gemaakt vanaf ipad scherm
+
 
 ### 17 augustus
 - schetsen
 
 ### 19 augustus
-- accordion toegevoegd mobiele versie, progressive disclosure
-- enhanced met animaties en pseudo elementen
-- caroussel gemaakt vanaf ipad scherm
+[stylen ipad scherm](https://github.com/Naddybs/the-met-redesign/commit/b74042034605aa8f99b1c78cb367a5b0bfa1b397)
 
 ### 20 augustus
 - schetsen
 - schetsen
 
 ### 22 + 23 augustus
+[filter functionaliteit](https://github.com/Naddybs/the-met-redesign/commit/07cba7b5d37a239145232c7ac5128fe9f21f67e3)
 - client side scripting, filter systeem toegeoegd, kan kunstwerken sectie filteren op afdelingen zonder terug te hoeven gaan naar afdelingen pagina, visuele wegwijzing
 - query parameters en dom manipulatie geleerd
 
 ### 24 + 25 augustus
+[e-mailformulier - post + JS  enhancement](https://github.com/Naddybs/the-met-redesign/commit/e717c3b64945ec4363a5336af71b8034fc03a0b8)
 - clientside scripting emial formulier met post aan de hand van web3forms API, voledig progressively enhanced, gebruiker krijgt duidelijke feedback en aanwijzingen ook zonder css en javascript, enhanced met css en javascript .
 - fromstates, fieldstates, form validation
