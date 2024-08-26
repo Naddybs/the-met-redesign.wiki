@@ -78,7 +78,7 @@ Voorbeelden:
 
 <img width="700" alt="Schermafbeelding 2024-08-25 om 21 42 45" src="https://github.com/user-attachments/assets/2122ac46-1c6f-4991-82a6-43155861bb93">
 
-<img width="700" alt="Schermafbeelding 2024-08-26 om 04 29 41" src="https://github.com/user-attachments/assets/d0992e1f-8eb0-473e-b249-2a5f37537aa6">
+<img width="400" alt="Schermafbeelding 2024-08-26 om 04 29 41" src="https://github.com/user-attachments/assets/d0992e1f-8eb0-473e-b249-2a5f37537aa6">
 
 <img width="700" alt="Schermafbeelding 2024-08-26 om 04 30 27" src="https://github.com/user-attachments/assets/d33ee0dc-47b8-4ecc-884d-27fecd0c7761">
 
