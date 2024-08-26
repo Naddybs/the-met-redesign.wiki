@@ -1,6 +1,7 @@
 # Ontwerpproces
+> Gedurende het project heb ik gebruik gemaakt van verschillende ontwerpmethoden zoals sitemaps, wireframes, wireflows, dataflows om een gestructureerd overzicht te krijgen van de website. 
 
-_Gedurende het project heb ik gebruik gemaakt van verschillende ontwerpmethoden zoals sitemaps, wireframes, wireflows, dataflows om een gestructureerd overzicht te krijgen van de website. _
+***
 
 ### ontwerp principes
 ### `consistency`
