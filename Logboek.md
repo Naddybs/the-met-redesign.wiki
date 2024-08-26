@@ -93,7 +93,7 @@
 ### `TESTEN`
 - usertest uitgevoerd, feedback ontvangen (wiki)
 ### `ONTWERPEN`
-- Breakdown schets accordion (wiki)
+- Breakdown schets accordion
 ### `BOUWEN`
 - feedback implementeren, accordion toegevoegd voor mobiele versie. Ontwerpkeuze om gebruikerservaring te verbeteren. 
 - Accordion enhanced met animaties en pseudo elementen voor visuele aanwijzingen.
