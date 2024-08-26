@@ -683,7 +683,7 @@ Toegankelijkheid is van groot belang om ervoor te zorgen dat de website bruikbaa
     </article>
 </header>
 ```
-- ARIA attributen, voor decoratieve afbeeldinenheb ik hidden true geveven zodat screenreaders het negeren en de focus op belangrijke dingen blijft
+- ARIA attributen, voor decoratieve afbeeldinenheb ik hidden true geveven zodat screenreaders het negeren en de focus op belangrijke dingen blijft.
 ```index.ejs
 <img src="/assets/painting-1.webp" alt="" style="width:100%; max-width: 300px;"  aria-hidden="true"> 
 ```
@@ -691,7 +691,6 @@ Toegankelijkheid is van groot belang om ervoor te zorgen dat de website bruikbaa
 ```index.ejs
    <p id="form-feedback" aria-live="polite"></p>
 ```
-- Alle interactieve elementen zijn volledig toegankelijk via het toetsenbord. 
 - De invoervelden voor het e-mailformulier zijn zo opgezet dat ze duidelijke visuele feedback geven bij foutieve invoer. Groene randen en achtergrondkleuren geven aan dat de invoer correct is, terwijl rode randen en achtergronden wijzen op foutieve invoer. 
 ```css
 input[type="email"]:valid, textarea:valid {
@@ -706,17 +705,13 @@ input[type="email"]:invalid, textarea:invalid {
 ```
 
 
--Ik heb moderne afbeeldingsformaten zoals WebP gebruikt, die minder bandbreedte vereisen zonder in te boeten op de kwaliteit. Dit verkort de laadtijden aanzienlijk, vooral op mobiele apparaten.
-- Ondanks mijn inspanningen om standaard breedte- en hoogtewaarden toe te voegen aan afbeeldingen voor een stabielere lay-out, bleef de performance op sommige pagina's een uitdaging. Dit is een aandachtspunt voor toekomstige optimalisaties.
+-Ik heb moderne afbeeldingsformaten zoals WebP gebruikt. Dit verkort de laadtijden, vooral op mobiele apparaten.
+- Ondanks dat ik heb geprobeerd om standaard breedte- en hoogtewaarden toe te voegen aan afbeeldingen voor een stabielere lay-out, bleef de performance op sommige pagina's een uitdaging. Dit is een aandachtspunt voor toekomstige optimalisaties.
 
 ```index.ejs
 <img src="/assets/painting-1.webp" alt="" style="width:100%; max-width: 300px;" aria-hidden="true">
 ```
 
-Resultaten en Verbeterpunten
-Mijn inspanningen op het gebied van toegankelijkheid hebben geresulteerd in bijna perfecte scores in toegankelijkheidstests. De website is goed bruikbaar voor mensen met verschillende soorten beperkingen, en belangrijke informatie wordt correct gepresenteerd.
-
-De performance van de website is over het algemeen goed, met scores rond de 75% en enkele uitzonderingen met bijna 98% performance. De belangrijkste gebieden voor toekomstige verbetering liggen in het optimaliseren van afbeeldingsformaten en het gebruik van Lazy Loading om de laadtijd te verkorten.
 
 
 
