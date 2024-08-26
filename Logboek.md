@@ -123,17 +123,27 @@
 - Breakdownschets filterfunctionaliteit, verwerking feedback van test.
 ### `ANALYSEREN`
 - Web3Forms API analyseren
-### `SCHETSEN`
+### `ONTWERPEN`
 - UI states schetsen e-mailformulier 
 
 ***
 
-### 22 + 23 augustus
-[filter functionaliteit](https://github.com/Naddybs/the-met-redesign/commit/07cba7b5d37a239145232c7ac5128fe9f21f67e3)
-- client side scripting, filter systeem toegeoegd, kan kunstwerken sectie filteren op afdelingen zonder terug te hoeven gaan naar afdelingen pagina, visuele wegwijzing
+## 22 + 23 augustus
+### `BOUWEN`
+- filterfunctionaliteit toegevoegd aan de afdelingenpagina. feedback verwerkt dat gebruikers kunnen filteren zonder terug te hoeven gaan naar afdelingenpagina. Visuele wegwijzing.
 - query parameters en dom manipulatie geleerd
+> Hoe heb ik dit bereikt?
+- [filter functionaliteit](https://github.com/Naddybs/the-met-redesign/commit/07cba7b5d37a239145232c7ac5128fe9f21f67e3)
+### `TESTEN`
+- Toegankelijkheid & performance test (wiki)
 
-### 24 + 25 augustus
-[e-mailformulier - post + JS  enhancement](https://github.com/Naddybs/the-met-redesign/commit/e717c3b64945ec4363a5336af71b8034fc03a0b8)
-- clientside scripting emial formulier met post aan de hand van web3forms API, voledig progressively enhanced, gebruiker krijgt duidelijke feedback en aanwijzingen ook zonder css en javascript, enhanced met css en javascript .
-- fromstates, fieldstates, form validation
+***
+
+##  24 + 25 augustus
+### `BOUWEN`
+- E-mailformulier gebouwd met de Web3Forms API, incl cientside scripting voor validatie en feedback.
+- Formulier is PE, werkt ook zonder JS en CSS
+- POST verzoek om gegevens naar API te sturen
+> Hoe heb ik dit bereikt?
+- [e-mailformulier - post + JS  enhancement](https://github.com/Naddybs/the-met-redesign/commit/e717c3b64945ec4363a5336af71b8034fc03a0b8)
+
