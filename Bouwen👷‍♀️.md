@@ -649,12 +649,74 @@ document.addEventListener('DOMContentLoaded', () => {
 - met behulp van een fetch functie worden de egegevens verzonden en zodra de verzending succesvol is ontvangt de gebruiker een groene melding met dat het succesvol is of bij een fout een rode error melding.
 - als laatste wordt na verzending de knop teruggezet naar zijn oorspronkelijke staat en wordt de knop dus weer actief. Hierdoor kan de gebruiker het formulier opnieuw gebruiken zonder de pagina te refreshen.
 
+<img width="910" alt="Schermafbeelding 2024-08-25 om 11 56 54" src="https://github.com/user-attachments/assets/09b43426-48fe-418b-a125-875c2e7b5c7f">
+
+<img width="1440" alt="Schermafbeelding 2024-08-25 om 11 57 12" src="https://github.com/user-attachments/assets/01f0bbf1-5d0f-42ec-8251-6268c74763ff">
+
+<img width="922" alt="Schermafbeelding 2024-08-26 om 05 17 24" src="https://github.com/user-attachments/assets/1ab1f18a-edfd-43b4-89b2-d9ea16702bde">
+
+
 
 ***
 
 # Toegankelijkheid & performance 
 
+Toegankelijkheid is van groot belang om ervoor te zorgen dat de website bruikbaar is voor alle gebruikers, inclusief diegenen met beperkingen. Hier zijn de belangrijkste maatregelen die ik heb genomen om de toegankelijkheid te verbeteren:
 
+- semantische HTML 
+```index.ejs
+<header class="hero-section" role="banner">
+    <section class="hero-image-bg">
+        <img src="/assets/painting-1.webp" alt="" style="width:100%; max-width: 300px;"  aria-hidden="true"> 
+        <img src="/assets/painting-2.webp" alt="" style="width:100%; max-width: 300px;"  aria-hidden="true">
+        <img src="/assets/painting-3.webp" alt="" style="width:100%; max-width: 300px;"  aria-hidden="true">
+        <img src="/assets/painting-4.webp" alt="" style="width:100%; max-width: 300px;"  aria-hidden="true">
+    </section>
+
+    <aside class="hero-overlay" aria-hidden="true"></aside> 
+
+    <article class="hero-content">
+        <h1 class="hero-title">
+            <span class="red-block">The Met Museum </span>
+            <span class="black-block">Collection</span>
+        </h1>
+    </article>
+</header>
+```
+- ARIA attributen, voor decoratieve afbeeldinenheb ik hidden true geveven zodat screenreaders het negeren en de focus op belangrijke dingen blijft
+```index.ejs
+<img src="/assets/painting-1.webp" alt="" style="width:100%; max-width: 300px;"  aria-hidden="true"> 
+```
+- Voor interactieve elementen zoals knoppen en formulieren heb ik aria-live="polite" gebruikt om ervoor te zorgen dat veranderingen in de inhoud (zoals foutmeldingen) op een duidelijke manier worden aangekondigd aan gebruikers van screenreaders.
+```index.ejs
+   <p id="form-feedback" aria-live="polite"></p>
+```
+- Alle interactieve elementen zijn volledig toegankelijk via het toetsenbord. 
+- De invoervelden voor het e-mailformulier zijn zo opgezet dat ze duidelijke visuele feedback geven bij foutieve invoer. Groene randen en achtergrondkleuren geven aan dat de invoer correct is, terwijl rode randen en achtergronden wijzen op foutieve invoer. 
+```css
+input[type="email"]:valid, textarea:valid {
+    border-color: #28a745;
+    background-color: #eaffea;
+}
+
+input[type="email"]:invalid, textarea:invalid {
+    border-color: #dc3545;
+    background-color: #ffe6e6;
+}
+```
+
+
+-Ik heb moderne afbeeldingsformaten zoals WebP gebruikt, die minder bandbreedte vereisen zonder in te boeten op de kwaliteit. Dit verkort de laadtijden aanzienlijk, vooral op mobiele apparaten.
+- Ondanks mijn inspanningen om standaard breedte- en hoogtewaarden toe te voegen aan afbeeldingen voor een stabielere lay-out, bleef de performance op sommige pagina's een uitdaging. Dit is een aandachtspunt voor toekomstige optimalisaties.
+
+```index.ejs
+<img src="/assets/painting-1.webp" alt="" style="width:100%; max-width: 300px;" aria-hidden="true">
+```
+
+Resultaten en Verbeterpunten
+Mijn inspanningen op het gebied van toegankelijkheid hebben geresulteerd in bijna perfecte scores in toegankelijkheidstests. De website is goed bruikbaar voor mensen met verschillende soorten beperkingen, en belangrijke informatie wordt correct gepresenteerd.
+
+De performance van de website is over het algemeen goed, met scores rond de 75% en enkele uitzonderingen met bijna 98% performance. De belangrijkste gebieden voor toekomstige verbetering liggen in het optimaliseren van afbeeldingsformaten en het gebruik van Lazy Loading om de laadtijd te verkorten.
 
 
 
