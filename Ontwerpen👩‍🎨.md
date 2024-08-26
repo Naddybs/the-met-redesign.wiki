@@ -7,16 +7,15 @@
 ### `consistency`
 - De huisstijl is door de hele website consistent gehouden door gebruik te maken van dezelfde kleuren en lettertypen.
 
-### Progressive disclosure
+### `Progressive disclosure`
 - Op de mobiele versie van de afdelingenpagina worden de afdelingen weergegeven in een accordion. Dit zorgt ervoor dat de gebruiker niet overweldigd wordt met teveel info.
 
-### Responsive design
+### `Responsive design`
 - Ik heb de website ontworpen met een mobile first benadering. Ik heb verschillende ontwerpen aan de hand van schermformaten.
 
-### Visual feedback
+### `Visual feedback`
 - De knoppen, zoals de filterknop en de verzendknop van het e-mailformulier, geven duidelijke visuele feedback wanneer ze worden ingedrukt. Bijvoorbeeld door van kleur te veranderen of door een loading state weer te geven.
 - De accordion bevat pijltjes die draaien om aan te geven dat de sectie geopend of gesloten is.
-
 
 ***
 
