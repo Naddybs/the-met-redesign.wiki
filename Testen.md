@@ -44,6 +44,7 @@ Ik heb een filterfunctie geïmplementeerd zodat gebruikers kunstwerken van een s
 
 Door deze aanpassingen heb ik ervoor gezorgd dat de website beter aansluit bij de behoeften van de gebruiker, met een verbeterde toegankelijkheid en gebruiksvriendelijkheid, vooral op mobiele apparaten.
 
+[Hoe heb ik het gedaan](https://github.com/Naddybs/the-met-redesign/wiki/Logboek#16-augustus)
 ***
 
 # Performance & toegankelijkheid
