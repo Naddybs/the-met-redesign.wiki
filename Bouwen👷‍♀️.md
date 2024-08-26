@@ -27,6 +27,15 @@ De basisstijlen zijn gericht op mobiele apparaten. Ik heb media queries toegepas
 
 </details>
 
+### Clientside scripting
+<details><summary>Hoe heb ik dit gedaan?</summary>
+
+Het e-mailformulier is enhanced met JS om directe feedback te geven bij het invulen van de velden en om een loading state weer te geven tijdens het verzenden van gegevens.
+
+- [Voorbeeld JS enhancement](https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#javascript-enhancing)
+
+</details>
+
 ### Semantische HTML
 
 <details><summary>Hoe heb ik dit gedaan?</summary>
