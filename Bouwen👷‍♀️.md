@@ -18,6 +18,16 @@ Ik heb laag voor laag verbeteringen toegevoegd. De kernfunctionaliteiten werken 
 
 </details>
 
+### Responsive design - mobile first
+<details><summary>Hoe heb ik dit gedaan?</summary>
+De basisstijlen zijn gericht op mobiele apparaten. Ik heb media queries toegepast om de layout aan te passen voor ipads en desktops.
+> Voorbeeld code
+<img width="200" alt="Schermafbeelding 2024-08-26 om 03 37 10" src="https://github.com/user-attachments/assets/4ea87d1b-d5e4-4d73-8fbf-9940e162ee45">
+
+</details>
+
+***
+
 
 ***
 
