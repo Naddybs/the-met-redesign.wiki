@@ -1,6 +1,12 @@
-### 1 augustus
+##  1 augustus
+
+### `ANALYSEREN`
 - Analyseren waar de opdracht over gaat, wat er wordt verwacht en hoe ik dit project ga aanpakken.
-> Hoe heb ik dit bereikt
+> Hoe heb ik dit bereikt:
+- Analyse van de opdracht, opdrachtomschrijving & doelstelling (wiki)
+- Onderzoeken hoe The Met Museum API werkt en welke data beschikbaar is (wiki)
+- Analyse van de huisstijl van The Met (wiki)
+
 
 ### 2 Augustus
 [Mappenstructuur commit](https://github.com/Naddybs/the-met-redesign/commit/26fc2a97716e45864dce4c3468cc584b6d1e43f9)
