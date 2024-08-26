@@ -5,7 +5,7 @@ In de analysefase heb ik de opdracht grondig geanalyseerd om een duidelijk beeld
 
 Daarnaast heb ik de huisstijl van The Met geanalyseerd om ervoor te zorgen dat mijn ontwerp in lijn is met de visuele identiteit van het museum. Dit hielp me bij het maken van cruciale ontwerpkeuzes, zoals de kleurenschema's, typografie en algemene lay-out van de website.
 
-Bewijs: Documentatie van API-analyse, lijst met benodigde gegevens, huisstijlrichtlijnen.
+https://github.com/Naddybs/the-met-redesign/wiki/Analyseren-%F0%9F%94%8D#opdrachtomschrijving
 
 ***
 
@@ -14,14 +14,14 @@ Tijdens de ontwerpfase heb ik verschillende methoden en technieken gebruikt om e
 
 Daarnaast heb ik een sitemap en dataflow gemaakt om de interactie tussen de verschillende pagina's en de API te begrijpen. Hierdoor kon ik zien hoe de gegevens door het systeem zouden stromen en welke routes ik moest definiëren om de website te laten werken. Dit proces zorgde ervoor dat ik de code goed kon structureren en organiseren.
 
-Bewijs: Wireframes, sitemap, dataflow-diagrammen.
+https://github.com/Naddybs/the-met-redesign/wiki/Ontwerpen%F0%9F%91%A9%E2%80%8D%F0%9F%8E%A8#server-structuur--data
 
 ***
 
 ## `Bouwfase: Realiseren van het ontwerp`
 De bouwfase heb ik stap voor stap opgebouwd met behulp van Node.js, Express, en EJS. Door gebruik te maken van The Met API heb ik data opgehaald via fetch methoden en dynamisch weergegeven op de pagina's. Het e-mailformulier op de detailpagina is gebouwd met de Web3Forms API, waarbij ik POST-verzoeken heb gebruikt om e-mails te verzenden. De website is ontwikkeld met een mobile-first benadering en progressively enhanced, wat betekent dat de kernfunctionaliteit werkt zonder JS, maar dat de ervaring wordt verbeterd voor gebruikers met JS ondersteuning. CSS werd gebruikt om de huisstijl van The Met te implementeren, en JS voegde extra interactiviteit toe, zoals filteren en directe feedback bij formulierinzendingen.
 
-Bewijs: Serveropzet, API-integraties, implementatie van frontend functionaliteiten.
+https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F
 
 ***
 
@@ -30,14 +30,15 @@ Tijdens de testfase heb ik verschillende methoden en technieken ingezet om de we
 
 Daarnaast heb ik de website getest op toegankelijkheid en performance door Lighthouse te gebruiken. Hierbij kwam naar voren dat er ruimte was voor verbetering, bijvoorbeeld door afbeeldingen te comprimeren en tekstcompressie toe te passen.
 
-Bewijs: Gebruikerstests, Lighthouse-rapporten, implementatie van verbeteringen.
+https://github.com/Naddybs/the-met-redesign/wiki/Testen
+https://github.com/Naddybs/the-met-redesign/wiki/Testen#performance--toegankelijkheid
 
 ***
 
 ## `Integratiefase: live zetten van de website`
 In de integratiefase heb ik mijn website live gezet via Render. Om de website online te krijgen, heb ik de nodige commando's in de terminal uitgevoerd om mijn Express app te starten en ervoor te zorgen dat alle routes correct werden weergegeven.
 
-Bewijs: Commando’s voor deployen, live-website, feedback op live-omgeving.
+https://github.com/Naddybs/the-met-redesign/wiki/Integreren
 
 
 
