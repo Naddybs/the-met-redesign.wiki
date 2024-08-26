@@ -38,7 +38,11 @@ Naast The Met API heb ik ook de Web3Forms API onderzocht voor het implementeren 
 
 Hoe werkt het?
 - Het e-mailformulier maakt gebruik van een POST verzoek om de ingevoerde gegevens naar de Web3Forms API te sturen.
+<img width="400" alt="Schermafbeelding 2024-08-26 om 02 07 18" src="https://github.com/user-attachments/assets/8d9e675e-4bf3-433b-8be1-d546a5c839f2">
+
 - Je krijgt een access key voor authenticatie en specifieke informatie
+<img width="400" alt="Schermafbeelding 2024-08-26 om 02 08 06" src="https://github.com/user-attachments/assets/a2ef1f97-c5f1-42fb-8a00-6abe5aa42568">
+
 - Het formulier werkt zonder JS 
 
 ***
