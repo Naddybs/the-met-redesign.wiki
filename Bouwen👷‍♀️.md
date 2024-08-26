@@ -39,14 +39,13 @@ Het e-mailformulier is enhanced met JS om directe feedback te geven bij het invu
 
 </details>
 
-### Semantische HTML
+### Semantische HTML & accessibility
 
 <details><summary>Hoe heb ik dit gedaan?</summary>
 Ik gebruik tags met semantische waarde om de structuur van de pagina te verduidelijken.
 
 > Voorbeeld
-
-<img width="200" alt="Schermafbeelding 2024-08-26 om 03 47 18" src="https://github.com/user-attachments/assets/80a09fd4-030f-4ec4-88c9-577ed71654c0">
+[Accessibility](https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#javascript)
 
 </details>
 
