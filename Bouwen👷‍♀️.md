@@ -14,7 +14,9 @@ Ik heb gebruik gemaakt van externe API's (The Met Museum API, Web3Forms API) om 
 <details><summary>Hoe heb ik dit gedaan?</summary>
 Ik heb laag voor laag verbeteringen toegevoegd. De kernfunctionaliteiten werken zonder JS of css.
 
+- [Voorbeeld core functionality](https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#laag-1--core-functionaity)
 - [Voorbeeld JS enhancement](https://github.com/Naddybs/the-met-redesign/wiki/Bouwen%F0%9F%91%B7%E2%80%8D%E2%99%80%EF%B8%8F#javascript-enhancing)
+
 
 </details>
 
