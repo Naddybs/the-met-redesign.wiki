@@ -70,37 +70,63 @@
 
 ***
 
-### 13 & 14 augustus
-[laag 2 enhancen css](https://github.com/Naddybs/the-met-redesign/commit/ccbe1c0f0a7d611811065da0a4855cd84455ae11)
-Pagina 1 enhancen met css, stijlen
+## 13 & 14 augustus
+### `BOUWEN`
+- CSS enhancement, basislaag van CSS toegepast, huisstijl implementeren
+> Hoe heb ik dit bereikt?
+- [laag 2 enhancen css](https://github.com/Naddybs/the-met-redesign/commit/ccbe1c0f0a7d611811065da0a4855cd84455ae11)
 
-### 15 augustus
-[dynamisch afbeeldingen koppelen - if else](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
-[dynamisch afbeeldingen koppelen- switch case](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
-- dynamisch afbeeldingen koppelen aan afdelingen
-- if else methode geprobeerd in de ejs
-- switch case methode ontdekt, toegepast, afdelingen pagina mooier gemaakt.
+***
 
-### 16 augustus
-[enhancen accordion toegevoegd](https://github.com/Naddybs/the-met-redesign/commit/46a99f57ed8b392567abc46b9956e2d29e47ab4f)
-[pijl animatie - visuele aanwijzing accordion](https://github.com/Naddybs/the-met-redesign/commit/cd5c3ae6e3cdb3bfaf3c30c03f87d49cfee821c4)
-[carousel vanaf ipad scherm - responsiveness](https://github.com/Naddybs/the-met-redesign/commit/bf6d2d1a9d0fd6146737935fbffa892968c9c924)
-- usertest
-- feedback implementeren accordion en caroussel toegevoegd
-- accordion toegevoegd mobiele versie, progressive disclosure
-- enhanced met animaties en pseudo elementen
-- caroussel gemaakt vanaf ipad scherm
+##  15 augustus
+### `BOUWEN`
+- Dynamisch afbeeldingen koppelen aan afdelingen.
+- If else statement geprobeerd, code onoverzichtelijk
+- Switch case methode ontdekt en toegepast, houdt de code overzichtelijk en onderhoudbaar.
+> Hoe heb ik dit bereikt?
+- [dynamisch afbeeldingen koppelen - if else](https://github.com/Naddybs/the-met-redesign/commit/0bb835719bfcb6d1307f555ce36fec81f92980fe)
+- [dynamisch afbeeldingen koppelen- switch case](https://github.com/Naddybs/the-met-redesign/commit/0c11a85f011058e7716805495f0b63aa2aa715c0)
+
+***
+
+## 16 augustus
+### `TESTEN`
+- usertest uitgevoerd, feedback ontvangen (wiki)
+### `ONTWERPEN`
+- Breakdown schets accordion (wiki)
+### `BOUWEN`
+- feedback implementeren, accordion toegevoegd voor mobiele versie. Ontwerpkeuze om gebruikerservaring te verbeteren. 
+- Accordion enhanced met animaties en pseudo elementen voor visuele aanwijzingen.
+- Caroussel gemaakt vanaf ipad scherm
+> Hoe heb ik dit bereikt?
+- [enhancen accordion toegevoegd](https://github.com/Naddybs/the-met-redesign/commit/46a99f57ed8b392567abc46b9956e2d29e47ab4f)
+- [pijl animatie - visuele aanwijzing accordion](https://github.com/Naddybs/the-met-redesign/commit/cd5c3ae6e3cdb3bfaf3c30c03f87d49cfee821c4)
+- [carousel vanaf ipad scherm - responsiveness](https://github.com/Naddybs/the-met-redesign/commit/bf6d2d1a9d0fd6146737935fbffa892968c9c924)
+
+***
 
 
-### 17 augustus
-- schetsen
+## 17 augustus
+### `ONTWERPEN`
+- Wireflow & wireframe schetsen alle pagina's, overzicht navigatiestructuur.
 
-### 19 augustus
-[stylen ipad scherm](https://github.com/Naddybs/the-met-redesign/commit/b74042034605aa8f99b1c78cb367a5b0bfa1b397)
+***
 
-### 20 augustus
-- schetsen
-- schetsen
+## 19 augustus
+### `BOUWEN`
+- [stylen ipad scherm](https://github.com/Naddybs/the-met-redesign/commit/b74042034605aa8f99b1c78cb367a5b0bfa1b397)
+
+***
+
+## 20 augustus
+### `ONTWERPEN`
+- Breakdownschets filterfunctionaliteit, verwerking feedback van test.
+### `ANALYSEREN`
+- Web3Forms API analyseren
+### `SCHETSEN`
+- UI states schetsen e-mailformulier 
+
+***
 
 ### 22 + 23 augustus
 [filter functionaliteit](https://github.com/Naddybs/the-met-redesign/commit/07cba7b5d37a239145232c7ac5128fe9f21f67e3)
