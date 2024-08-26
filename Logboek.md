@@ -7,32 +7,65 @@
 - Onderzoeken hoe The Met Museum API werkt en welke data beschikbaar is (wiki)
 - Analyse van de huisstijl van The Met (wiki)
 
+***
 
-### 2 Augustus
+
+## 2 augustus
+
+### `BOUWEN`
+- Opzetten van de mappenstructuur van het project en het aanmaken van package.json voor het beheren van dependencies.
 [Mappenstructuur commit](https://github.com/Naddybs/the-met-redesign/commit/26fc2a97716e45864dce4c3468cc584b6d1e43f9)
 
 [Package json aangemaakt](https://github.com/Naddybs/the-met-redesign/commit/7264423f0046fb6ab7bdb1e02640ab16360ced64)
 
-### 3 augustus
-- schetsen 
+***
 
-### 5 augustus
+##  3 augustus
+### `ONTWERPEN`
+- Geschetst hoe de code structuur eruit ziet voor de functie om data op te halen met FETCH.
+- Geschetst hoe de gegevens via de API door het systeem stromen, datafow. Overzicht krijgen in de structuur.
+(wiki)
+
+***
+
+## 4 augustus
+### `ONTWERPEN`
+- De structuur van de website in kaart gebracht met behulp van de API analyse. Sitemap geschetst.
+- ideeën generen voor layout 
+***
+
+##  5 augustus
+### `BOUWEN`
+
+- Data ophalen uit The Met API met FETCH
 [Fetch methode ophalen data](https://github.com/Naddybs/the-met-redesign/commit/325b2c71af2121afc8993a46b165c46fd0bb2f49)
-- Ophalen van data met fetch, routes definieren, data dynamisch weergeven
-- making sense of the code, documenteren van uitleg en begrijpen. 
+
+***
 
 ### 6 augustus
-schetsen
+## `ONTWERPEN`
+- Schetsen van wireframes, huisstijl implementeren, mobile first
+
+***
+
 
 ### 7 & 8 augustus
+### `BOUWEN`
+- Op basis van de sitemap routes gedefinieerd voor het ophalen van afdelingen
 [Routes definieren](https://github.com/Naddybs/the-met-redesign/commit/4b487ee0bbf599cc917160d4285b0dc739455689c)
-- Routes definieren  en index correct renderen.
-- schetsen 
+### `ONTWERPEN`
+- Schetsen, wireframe
 
-### 9 augustus
+***
+
+## 9 augustus
+### `BOUWEN`
+- routes gedefinieerd voor het dynamisvh weergeven van data op de pagina's.
 [Routes definieren & dynamisch data renderen](https://github.com/Naddybs/the-met-redesign/commit/7e5f6c0780a29099da3c5c2bcc59f7d34194833a)
-- routes afgerond, paginas gemaakt, data opgehaald en dynamisch weergegeven per pagina in de index
-- schetsen 
+### `ONTWERPEN`
+- schetsen, wireframe
+
+***
 
 ### 13 & 14 augustus
 [laag 2 enhancen css](https://github.com/Naddybs/the-met-redesign/commit/ccbe1c0f0a7d611811065da0a4855cd84455ae11)
