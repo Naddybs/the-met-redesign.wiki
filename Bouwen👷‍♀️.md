@@ -26,9 +26,12 @@ De basisstijlen zijn gericht op mobiele apparaten. Ik heb media queries toegepas
 <img width="200" alt="Schermafbeelding 2024-08-26 om 03 37 10" src="https://github.com/user-attachments/assets/4ea87d1b-d5e4-4d73-8fbf-9940e162ee45">
 
 </details>
+
 ### Semantische HTML
+
 <details><summary>Hoe heb ik dit gedaan?</summary>
 Ik gebruik tags met semantische waarde om de structuur van de pagina te verduidelijken.
+
 > Voorbeeld
 
 <img width="200" alt="Schermafbeelding 2024-08-26 om 03 47 18" src="https://github.com/user-attachments/assets/80a09fd4-030f-4ec4-88c9-577ed71654c0">
