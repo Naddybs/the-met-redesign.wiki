@@ -23,7 +23,8 @@
 ### `Visual feedback`
 - De knoppen, zoals de filterknop en de verzendknop van het e-mailformulier, geven duidelijke visuele feedback wanneer ze worden ingedrukt. Bijvoorbeeld door van kleur te veranderen of door een loading state weer te geven.
 - De accordion bevat pijltjes die draaien om aan te geven dat de sectie geopend of gesloten is.
-<img width="400" alt="Schermafbeelding 2024-08-26 om 04 24 33" src="https://github.com/user-attachments/assets/b496e524-8bd4-4506-8353-72ca5a1b1f27">
+<img width="400" alt="Schermafbeelding 2024-08-26 om 04 26 01" src="https://github.com/user-attachments/assets/e1600c54-d9a1-4ab6-a233-e0c1d31aac36">
+
 
 ***
 
