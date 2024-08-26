@@ -49,7 +49,10 @@ Ik gebruik tags met semantische waarde om de structuur van de pagina te verduide
 
 
 ***
-
+## Conventies
+### Consistente structuur & naamgeving
+### Het gebruiken van comments
+### CSS nesting
 
 ***
 
