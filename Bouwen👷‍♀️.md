@@ -10,6 +10,10 @@ Ik heb gebruik gemaakt van externe API's (The Met Museum API, Web3Forms API) om 
 
 </details>
 
+### Progressive enhancement
+Ik heb laag voor laag verbeteringen toegevoegd. De kernfunctionaliteiten werken zonder JS of css.
+
+
 
 ***
 
