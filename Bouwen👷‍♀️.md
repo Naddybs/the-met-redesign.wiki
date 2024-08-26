@@ -580,7 +580,8 @@ Ik heb voor mijn detailpagina een `email formulier` gebouwd aan de hand van de `
 
 <img width="900" alt="Schermafbeelding 2024-08-25 om 11 56 54" src="https://github.com/user-attachments/assets/09b43426-48fe-418b-a125-875c2e7b5c7f">
 
-<img width="900" alt="Schermafbeelding 2024-08-25 om 11 57 12" src="https://github.com/user-attachments/assets/01f0bbf1-5d0f-42ec-8251-6268c74763ff">
+<img width="900" alt="Schermafbeelding 2024-08-26 om 05 41 37" src="https://github.com/user-attachments/assets/f9858674-830b-40e0-8018-ecd7c7e79db8">
+
 
 ### Javascript enhancing 
 ```JavaScript
