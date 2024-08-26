@@ -1,5 +1,12 @@
 ## principes & conventies
 
+### Gebruiken van API's & endpoints
+> Hoe heb ik dit gedaan?
+Ik heb gebruik gemaakt van externe API's (The Met Museum API, Web3Forms API) om dynamische data op te halen en deze te implementeren in de website. 
+- 
+
+
+
 ***
 
 
