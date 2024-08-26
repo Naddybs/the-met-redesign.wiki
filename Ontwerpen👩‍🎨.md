@@ -7,15 +7,23 @@
 ### `consistency`
 - De huisstijl is door de hele website consistent gehouden door gebruik te maken van dezelfde kleuren en lettertypen.
 
+<img width="400" alt="Schermafbeelding 2024-08-25 om 21 47 07" src="https://github.com/user-attachments/assets/4e3170f8-f4f9-466d-b3c3-1a2f1cf06cd5">
+
+
 ### `Progressive disclosure`
 - Op de mobiele versie van de afdelingenpagina worden de afdelingen weergegeven in een accordion. Dit zorgt ervoor dat de gebruiker niet overweldigd wordt met teveel info.
 
+<img width="400" alt="Schermafbeelding 2024-08-26 om 04 23 07" src="https://github.com/user-attachments/assets/e7139f6e-0e05-4e48-9b05-5595b1487651">
+
+
 ### `Responsive design`
 - Ik heb de website ontworpen met een mobile first benadering. Ik heb verschillende ontwerpen aan de hand van schermformaten.
+<img width="400" alt="Schermafbeelding 2024-08-26 om 04 24 33" src="https://github.com/user-attachments/assets/bc0867ed-49f5-4195-9597-39b8522bd80b">
 
 ### `Visual feedback`
 - De knoppen, zoals de filterknop en de verzendknop van het e-mailformulier, geven duidelijke visuele feedback wanneer ze worden ingedrukt. Bijvoorbeeld door van kleur te veranderen of door een loading state weer te geven.
 - De accordion bevat pijltjes die draaien om aan te geven dat de sectie geopend of gesloten is.
+<img width="400" alt="Schermafbeelding 2024-08-26 om 04 24 33" src="https://github.com/user-attachments/assets/b496e524-8bd4-4506-8353-72ca5a1b1f27">
 
 ***
 
