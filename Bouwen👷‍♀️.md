@@ -442,6 +442,30 @@ Deze code is een techniek in javascript om waarden uit een object op een handige
 
 - De `if statement` gebruik ik om te controleren of `departmentID` niet bestaat of leeg is, `!departmentID` oftewel als er geen departmentID is wordt er een reactie teruggestuurd met dat er een fout is opgetreden.
 
+`Ophalen van objecten en details`
+
+```server.js
+const objectIDs = await fetchDepartmentObjects(departmentId);
+const objects = await Promise.all(objectIDs.map(async (id) => {
+    return await fetchObjectDetails(id);
+}));
+```
+Als de` departmentId `aanwezig is, haalt de server eerst een lijst van object ID's op die bij die afdeling horen met` fetchDepartmentObjects`. Daarna worden de details van elk object opgehaald met `fetchObjectDetails`.
+Terugsturen van de resultaten:
+
+```server.js
+res.json(objects); // Stuur de gefilterde objecten als JSON naar de client
+```
+De opgehaalde objecten worden teruggestuurd naar de client in JSON format, zodat ze op de pagina kunnen worden weergegeven.
+
+```server.js
+} catch (error) {
+    res.status(500).json({ error: 'An error occurred while fetching objects' });
+}
+```
+Als er iets misgaat tijdens het ophalen van de gegevens, wordt een foutmelding teruggestuurd naar de client. Dit zorgt ervoor dat de gebruiker op de hoogte is van het probleem en het helpt bij het debuggen.
+
+
 ### Filter dropdown
 
 ```index.ejs
