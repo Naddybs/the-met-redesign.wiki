@@ -566,7 +566,8 @@ artworksGallery.innerHTML = '';
 - Deze code zorgt ervoor dat wanneer een gebruiker een afdeling selecteert via de filter, alleen de kunstwerken van die specifieke afdeling worden weergegeven.
 
 </details>
-
+<img width="1440" alt="Schermafbeelding 2024-08-28 om 02 11 18" src="https://github.com/user-attachments/assets/4f5c6075-a923-4a0e-a558-e16cc2ed3479">
+> progressively enhanced
 ***
 # Email formulier POST
 `24+25 augustus`
