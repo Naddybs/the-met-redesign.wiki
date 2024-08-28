@@ -442,7 +442,7 @@ Deze code is een techniek in javascript om waarden uit een object op een handige
 
 - De `if statement` gebruik ik om te controleren of `departmentID` niet bestaat of leeg is, `!departmentID` oftewel als er geen departmentID is wordt er een reactie teruggestuurd met dat er een fout is opgetreden.
 
-`Ophalen van objecten en details`
+### Ophalen van objecten en details
 
 ```server.js
 const objectIDs = await fetchDepartmentObjects(departmentId);
